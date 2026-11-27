@@ -1,0 +1,84 @@
+{
+  "accuracy": 1.0,
+  "classification_report": {
+    "BAJA_URGENTE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75
+    },
+    "CONSULTA_SIEBEL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75
+    },
+    "DERIVACION_HUMANA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75
+    },
+    "RAG_FAQ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75
+    },
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "BAJA_URGENTE",
+      "CONSULTA_SIEBEL",
+      "DERIVACION_HUMANA",
+      "RAG_FAQ"
+    ],
+    "matrix": [
+      [
+        75,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        75,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        75,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        75
+      ]
+    ]
+  },
+  "train_size": 1200,
+  "test_size": 300,
+  "total_samples": 1500,
+  "model_params": {
+    "vectorizer": "TfidfVectorizer(ngram_range=(1,2), max_features=3000)",
+    "classifier": "LogisticRegression(C=1.0, max_iter=500)",
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}

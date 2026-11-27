@@ -1,0 +1,1501 @@
+texto_consulta,clase_intencion
+"Me urge, ¿Pueden revisar si tengo deuda pendiente?",CONSULTA_SIEBEL
+"Disculpa, Me están vulnerando mis derechos como consumidor llevo horas esperando",DERIVACION_HUMANA
+Una pregunta: Voy a ir a la OTIC si siguen cobrándome de más,DERIVACION_HUMANA
+"Oye, Me están vulnerando mis derechos como consumidor",DERIVACION_HUMANA
+una pregunta: ¿en qué estado está mi solicitud de portabilidad? estoy chato,CONSULTA_SIEBEL
+¿Cómo activo el pago automático PAC?,RAG_FAQ
+"Buenas, Deseo desuscribirme del servicio de internet hogar estoy chato",BAJA_URGENTE
+Una pregunta: Doy de baja el plan porque me voy del país porfa,BAJA_URGENTE
+¿CÓMO DOY DE BAJA SI ESTOY EN PERMANENCIA? GRACIAS,BAJA_URGENTE
+"BUENAS NOCHES, ¿PUEDEN ACTUALIZAR MI DIRECCIÓN EN EL SISTEMA?",CONSULTA_SIEBEL
+Necesito ayuda: ¿Pueden confirmar mi número de cliente? porfa,CONSULTA_SIEBEL
+"Buenos días, Quiero el número de mi reclamo para seguimiento legal llevo horas esperando",DERIVACION_HUMANA
+"ME URGE, QUIERO EL NÚMERO DE MI RECLAMO PARA SEGUIMIENTO LEGAL YA INTENTÉ DE TODO",DERIVACION_HUMANA
+"Estimados, Necesito hablar con una persona real, no con un bot llevo horas esperando",DERIVACION_HUMANA
+Necesito ayuda: Quiero poner un reclamo en SUBTEL no aguanto más,DERIVACION_HUMANA
+"Buenas tardes, Llevo 3 meses con el mismo problema y nadie me soluciona ya intenté de todo",DERIVACION_HUMANA
+"Por favor, ¿Cuánto tiempo lleva mi reclamo sin resolver?",CONSULTA_SIEBEL
+"Me urge, ¿Cuándo vence mi boleta de este mes? porfa",RAG_FAQ
+"Mira, Llevo esperando más de 30 minutos, esto es inaceptable no aguanto más",DERIVACION_HUMANA
+"una pregunta: ya no quiero el plan, me quiero salir lo necesito hoy",BAJA_URGENTE
+"Buenas tardes, Ya puse un reclamo en SERNAC y necesito seguimiento",DERIVACION_HUMANA
+"buenas tardes, me dijeron que iban a aplicar un descuento, ¿se hizo? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Me urge, Necesito que un ejecutivo me llame de vuelta",DERIVACION_HUMANA
+Necesito ayuda: ¿Cuáles son los planes de fibra disponibles? gracias,RAG_FAQ
+Una pregunta: Quiero terminar mi contrato anticipadamente ¿pueden ayudarme?,BAJA_URGENTE
+"Disculpa, ¿Puedo agregar una línea adicional a mi plan?",RAG_FAQ
+"Hola, No quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+"Hola, ¿Cómo activo el pago automático PAC?",RAG_FAQ
+"Consulta rápida: Es la tercera vez que llamo por lo mismo, ya me aburrí llevo horas esperando",DERIVACION_HUMANA
+"Por favor, No me funciona el decodificador de tele",RAG_FAQ
+"Disculpa, Necesito presentar un recurso de protección",DERIVACION_HUMANA
+Urgente: Quiero poner un reclamo formal y que quede registrado gracias,DERIVACION_HUMANA
+Una consulta: ¿Se activó correctamente mi plan nuevo? porfa,CONSULTA_SIEBEL
+Una consulta: Exijo hablar con un supervisor ahora ojalá me ayuden,DERIVACION_HUMANA
+"me urge, ¿qué hago si la luz del router está roja?",RAG_FAQ
+"Me urge, Necesito cancelar antes de que me cobren otro mes",BAJA_URGENTE
+"Hola, Ya contraté con otra compañía, cancelen mi plan",BAJA_URGENTE
+Urgente: ¿Cómo reinicio el router?,RAG_FAQ
+Consulta rápida: ¿Pueden cambiar el correo asociado a mi cuenta?,CONSULTA_SIEBEL
+"Una pregunta: Me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+"Buenas noches, Necesito baja inmediata, me están cobrando un servicio malo no aguanto más",BAJA_URGENTE
+"por favor, necesito hablar con una persona real, no con un bot",DERIVACION_HUMANA
+"Una consulta: Ya contraté con otra compañía, cancelen mi plan ojalá me ayuden",BAJA_URGENTE
+Necesito ayuda: Me quiero dar de baja pero quiero conservar el número,BAJA_URGENTE
+Una pregunta: Voy a ir a la OTIC si siguen cobrándome de más me tienen aburrido,DERIVACION_HUMANA
+"Buenas tardes, Llevo semanas sin intenet y nadie se hace cargo me tienen aburrido",DERIVACION_HUMANA
+¿Puedo pedir boleta electrónica? no aguanto más,RAG_FAQ
+"Me urge, ¿Cómo activo el pago automático PAC? ojalá me ayuden",RAG_FAQ
+Urgente: ¿Se procesó mi solicitud de mudanza? no aguanto más,CONSULTA_SIEBEL
+Una pregunta: ¿Cuánto cuesta la cuota mensual de mi plan?,RAG_FAQ
+"Buenos días, ¿Hay descuento por pago automático?",RAG_FAQ
+Una consulta: Necesito el detalle de las llamadas de este mes,CONSULTA_SIEBEL
+"Mira, Necesito revisar mis datos de cliente",CONSULTA_SIEBEL
+"hola, necesito cancelar antes de que me cobren otro mes llevo horas esperando",BAJA_URGENTE
+"Por favor, Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Perdón, ¿Cuándo me cortan si no pago? ¿pueden ayudarme?",RAG_FAQ
+"buenas, quiero poner un reclamo formal y que quede registrado ¿pueden ayudarme?",DERIVACION_HUMANA
+"HOLA, ME ESTÁN ACOSANDO CON LLAMADAS DE COBRANZA INDEBIDA",DERIVACION_HUMANA
+"Me urge, Necesito un certificado de que estoy al día",CONSULTA_SIEBEL
+"Urgente: Me cortaron el servicio sin aviso, es ilegal porfa",DERIVACION_HUMANA
+"Me urge, ¿Qué hago si la luz del router está roja? porfa",RAG_FAQ
+"por favor, me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+Una pregunta: Necesito el detalle de las llamadas de este mes ojalá me ayuden,CONSULTA_SIEBEL
+"Mira, Me están cobrando un servicio que nunca contraté",DERIVACION_HUMANA
+"Disculpa, Necesito una constancia de pago al día porfa",CONSULTA_SIEBEL
+Necesito ayuda: ¿Pueden enviarme el contrato por correo?,CONSULTA_SIEBEL
+"Buenas tardes, Me dijeron que me devolvían la plata y nunca lo hicieron",DERIVACION_HUMANA
+¿Se procesó mi solicitud de mudanza? lo necesito hoy,CONSULTA_SIEBEL
+"Buenas, Es la tercera vez que llamo por lo mismo, ya me aburrí porfa",DERIVACION_HUMANA
+Necesito ayuda: Exijo una compensación por la caída del servicio,DERIVACION_HUMANA
+"Hola, Me cambiaron el plan sin mi consentimiento, esto es fraude estoy chato",DERIVACION_HUMANA
+"Oiga, Necesito revisar mis datos de cliente",CONSULTA_SIEBEL
+"Por favor, Quiero dar de baja la línea de teléfono fijo es urgente",BAJA_URGENTE
+"hola buenas, quiero la baja porque el servicio es pésimo",BAJA_URGENTE
+Una consulta: ¿Cuándo vence mi boleta de este mes? es urgente,RAG_FAQ
+Necesito ayuda: Quiero saber de los planes de internet hogar no sé qué hacer,RAG_FAQ
+Urgente: Quiero poner un reclsmo formal y que quede registrado porfa,DERIVACION_HUMANA
+"oye, quiero la baja porque el servicio es pésimo",BAJA_URGENTE
+"Oye, Me quiero ir, ¿tienen multa por baja anticipada?",BAJA_URGENTE
+Una pregunta: ¿Se activó correctamente mi plan nuevo?,CONSULTA_SIEBEL
+"Buenas noches, Mi internet está lento hace rato, ¿qué hago? no sé qué hacer",RAG_FAQ
+"Urgente: Me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+"Por favor, ¿Cómo funciona la portabilidad numérica? no aguanto más",RAG_FAQ
+"Buenas noches, Me quiero dar de baja pero quiero conservar el número ojalá me ayuden",BAJA_URGENTE
+"Me urge, ¿Pueden enviarme el contrato por correo? no sé qué hacer",CONSULTA_SIEBEL
+"Me urge, Ya puse un reclamo en SERNAC y necesito seguimiento",DERIVACION_HUMANA
+"Buenos días, Necesito que me cambien el nombre del titular",CONSULTA_SIEBEL
+"Oiga, ¿Cuántas gigas incluye mi plan de celular? estoy chato",RAG_FAQ
+"Buenas tardes, ¿Puedo agregar una línea adicional a mi plan? ojalá me ayuden",RAG_FAQ
+"Estimados, ¿Pueden actualizar mi dirección en el sistema?",CONSULTA_SIEBEL
+"Estimados, Quiero poner un reclam en SUBTEL porfa",DERIVACION_HUMANA
+"Mira, ¿Pueden revisar si tengo deuda pendiente?",CONSULTA_SIEBEL
+"buenas noches, ¿puedo usar esim con ustedes?",RAG_FAQ
+"Buenas, Por favor den de baja mi servicio lo antes posible me tienen aburrido",BAJA_URGENTE
+Una pregunta: Quiero terminar mi contrato anticipadamente,BAJA_URGENTE
+"Hola, Me dijeron que iban a aplicar un descuento, ¿se hizo?",CONSULTA_SIEBEL
+"por favor, ¿cómo configuro un repetidor wi-fi?",RAG_FAQ
+"buenos días, ¿hay descuento por pago automático?",RAG_FAQ
+"Disculpa, ¿Cuál es el estado de mi reclamo número 131244?",CONSULTA_SIEBEL
+"Buenas tardes, Necesito hablar con el departamento legal por favor",DERIVACION_HUMANA
+"Por favor, Necesito actualizar mi RUT en la cuenta porfa",CONSULTA_SIEBEL
+Necesito ayuda: Quiero el número de mi reclamo para seguimiento legal ya intenté de todo,DERIVACION_HUMANA
+"oiga, ya no quiero el plan, me quiero salir",BAJA_URGENTE
+"Oiga, ¿Dónde repongo mi chip? lo necesito hoy",RAG_FAQ
+Una pregunta: Deseo terminar la relación contractual con ustedes,BAJA_URGENTE
+¿Puedo usar eSIM con ustedes? lo necesito hoy,RAG_FAQ
+"Hola buenas, Necesito actualizar mi RUT en la cuenta estoy chato",CONSULTA_SIEBEL
+"Por favor, ¿Cuánto tiempo lleva mi reclsmo sin resolver? ya intenté de todo",CONSULTA_SIEBEL
+"Disculpa, Quiero ver los movimientos de mi cuenta gracias",CONSULTA_SIEBEL
+"Disculpa, Me están vulnerando mis derechos como consumidor",DERIVACION_HUMANA
+"Estimados, Llevo semanas sin intenet y nadie se hace cargo",DERIVACION_HUMANA
+"me urge, ¿cuándo me cortan si no pago?",RAG_FAQ
+"Hola, ¿Está registrado mi cambio de plan? ya intenté de todo",CONSULTA_SIEBEL
+"Disculpa, Necesito que me cancelen el servicio de televisión",BAJA_URGENTE
+"buenas tardes, me quiero ir, ¿tienen multa por baja anticipada? me tienen aburrido",BAJA_URGENTE
+"Estimados, Se me cayó la fibra óptica y no vuelve por favor",RAG_FAQ
+"Hola buenas, Me niego a seguir hablando con un chatbot, páseme a un humano estoy chato",DERIVACION_HUMANA
+"estimados, ¿puedo conectar mi propio router? ¿pueden ayudarme?",RAG_FAQ
+"Buenas, Necesito un comprobante para mi reclamo en SUBTEL no aguanto más",DERIVACION_HUMANA
+"disculpa, ¿pueden actualizar mi dirección en el sistema? gracias",CONSULTA_SIEBEL
+"Perdón, Necesito una constancia de pago al día",CONSULTA_SIEBEL
+Una pregunta: Quiero terminar mi contrato anticipadamente por favor,BAJA_URGENTE
+"Perdón, Necesito baja inmediata, me están cobrando un servicio malo",BAJA_URGENTE
+"Buenos días, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+Una consulta: Quiero dar de baja la línea de teléfono fijo gracias,BAJA_URGENTE
+"Perdón, ¿Cómo hago un reclamo por cobro indebido? gracias",RAG_FAQ
+consulta rápida: ¿cuánto cuesta la cuota mensual de mi plan?,RAG_FAQ
+"me urge, me niego a seguir hablando con un chatbot, páseme a un humano",DERIVACION_HUMANA
+Necesito ayuda: ¿Hasta cuándo tengo plazo para pagar sin recargo? es urgente,RAG_FAQ
+"Buenas noches, Llevo esperando más de 30 minutos, esto es inaceptable porfa",DERIVACION_HUMANA
+UNA CONSULTA: ¿HAY DESCUENTO POR PAGO AUTOMÁTICO? LLEVO HORAS ESPERANDO,RAG_FAQ
+"Buenas, Me están vulnerando mis derechos como consumidor",DERIVACION_HUMANA
+"Perdón, Necesito revisar mis datos de cliente ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Oiga, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Hola buenas, Necesito revisar mis datos de cliente ¿pueden ayudarme?",CONSULTA_SIEBEL
+Consulta rápida: Me cambiaron el router y ahora anda peor gracias,RAG_FAQ
+"Mira, Quiero dar de baja la línea de teléfono fijo no aguanto más",BAJA_URGENTE
+"Hola, Doy de baja el plan porque me voy del país ya intenté de todo",BAJA_URGENTE
+Una pregunta: Necesito el detalle de las llamadas de este mes,CONSULTA_SIEBEL
+"mira, necesito hablar con una persona real, no con un bot ojalá me ayuden",DERIVACION_HUMANA
+"Buenos días, Doy de baja porque la fibra nunca funcionó bien es urgente",BAJA_URGENTE
+"Una pregunta: Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Una consulta: Se me pasó la fecha de pago, ¿me van a cortar el servicio? por favor",RAG_FAQ
+"Hola buenas, Me cortaron el servicio sin aviso, es ilegal no sé qué hacer",DERIVACION_HUMANA
+"Estimados, Llevo esperando más de 30 minutos, esto es inaceptable estoy chato",DERIVACION_HUMANA
+"Buenas, Me quiero dar de baja pero quiero conservar el número llevo horas esperando",BAJA_URGENTE
+"Perdón, Voy a ir a la OTIC si siguen cobrándome de más",DERIVACION_HUMANA
+"BUENOS DÍAS, ME CORTARON EL SERVICIO SIN AVISO, ES ILEGAL YA INTENTÉ DE TODO",DERIVACION_HUMANA
+"Consulta rápida: Ya no quiero el plan, me quiero salir",BAJA_URGENTE
+"Mira, ¿Hasta cuándo tengo plazo para pagar sin recargo?",RAG_FAQ
+"por favor, me niego a seguir hablando con un chatbot, páseme a un humano ojalá me ayuden",DERIVACION_HUMANA
+Necesito que me cancelen el servicio de televisión,BAJA_URGENTE
+Urgente: Me están mandando a dar vueltas entre departamentos por favor,DERIVACION_HUMANA
+"Estimados, ¿Qué plan me conviene si trabajo desde la casa?",RAG_FAQ
+Necesito ayuda: ¿Pueden cambiar el correo asociado a mi cuenta? no sé qué hacer,CONSULTA_SIEBEL
+"Buenos días, Exijo hablar con un supervisor ahora es urgente",DERIVACION_HUMANA
+"Hola buenas, ¿Cuánto sale el plan con Netflix incluido?",RAG_FAQ
+"Buenas, Quiero que me indemnicen por los días sin servicio",DERIVACION_HUMANA
+"buenas, necesito un certificado de que estoy al día llevo horas esperando",CONSULTA_SIEBEL
+"estimados, quiero hacer un reclamo formal por mal servicio llevo horas esperando",DERIVACION_HUMANA
+Una pregunta: ¿Se procesó mi solicitud de mudanza? por favor,CONSULTA_SIEBEL
+Quiero ver las facturas de los últimos 6 meses,CONSULTA_SIEBEL
+"Hola buenas, ¿Qué plan me conviene si trabajo desde la casa?",RAG_FAQ
+Necesito ayuda: Exijo hablar con un supervisor ahora no sé qué hacer,DERIVACION_HUMANA
+"Buenas tardes, Quiero el número de mi reclamo para seguimiento legal",DERIVACION_HUMANA
+Consulta rápida: ¿Puedo pagar con tarjeta de crédito? lo necesito hoy,RAG_FAQ
+"Hola buenas, ¿Pueden cambiar el correo asociado a mi cuenta?",CONSULTA_SIEBEL
+"buenas noches, deseo terminar la relación contractual con ustedes",BAJA_URGENTE
+Una pregunta: Quiero saber si mi contrato tiene cláusula de permanencia,CONSULTA_SIEBEL
+"oiga, voy a publicar esto en redes sociales si no lo resuelven estoy chato",DERIVACION_HUMANA
+"perdón, necesito que me cancelen el servicio de televisión",BAJA_URGENTE
+"OYE, QUIERO VER EL HISTORIAL DE MIS PAGOS POR FAVOR",CONSULTA_SIEBEL
+Urgente: ¿Cuál es el procedimiento para dar de baja todo?,BAJA_URGENTE
+Urgente: ¿Puedo fraccionar el pago de mi boleta? lo necesito hoy,RAG_FAQ
+"Perdón, Me quiero cambiar desde otra compañía ya intenté de todo",RAG_FAQ
+"Me urge, ¿Cuánto me cobran por salirme del plan antes de tiempo?",BAJA_URGENTE
+"Mira, Me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+"Mira, Necesito que me cambien el nombre del titular ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Disculpa, ¿Cuándo me cortan si no pago? es urgente",RAG_FAQ
+Necesito ayuda: Quiero saber cuántos gigas he consumido este mes,CONSULTA_SIEBEL
+"BUENOS DÍAS, EL TÉCNICO DAÑÓ UNA PARED Y NADIE RESPONDE NO SÉ QUÉ HACER",DERIVACION_HUMANA
+"Estimados, ¿Cómo doy de baja si estoy en permanencia? por favor",BAJA_URGENTE
+"Perdón, Cancélenme todo, internet, teléfono y tele porfa",BAJA_URGENTE
+"perdón, llevo 3 meses con el mismo problema y nadie me soluciona no aguanto más",DERIVACION_HUMANA
+"HOLA, ¿PUEDEN CONFIRMAR MI NÚMERO DE CLIENTE? GRACIAS",CONSULTA_SIEBEL
+"Buenas tardes, Ya contraté con otra compañía, cancelen mi plan ojalá me ayuden",BAJA_URGENTE
+"Hola buenas, Quiero ver el historial de mis pagos no sé qué hacer",CONSULTA_SIEBEL
+"Por favor, ¿Cuándo me instalan el servicio que contraté? llevo horas esperando",CONSULTA_SIEBEL
+"Una pregunta: Necesito baja inmediata, me están cobrando un servision malo lo necesito hoy",BAJA_URGENTE
+"Hola, ¿Hay descuento por pago automático?",RAG_FAQ
+Quiero ver las facturas de los últimos 6 meses me tienen aburrido,CONSULTA_SIEBEL
+"Oye, ¿Pueden confirmar mi número de cliente? ya intenté de todo",CONSULTA_SIEBEL
+"Me urge, ¿Pueden revisar si tengo deuda pendiente? me tienen aburrido",CONSULTA_SIEBEL
+"Mira, Necesito el detalle de las llamadas de este mes ¿pueden ayudarme?",CONSULTA_SIEBEL
+Consulta rápida: ¿Pueden enviarme el contrato por correo? ya intenté de todo,CONSULTA_SIEBEL
+"Me urge, ¿Dónde repongo mi chip? lo necesito hoy",RAG_FAQ
+"buenas noches, el técnico dañó una pared y nadie responde",DERIVACION_HUMANA
+"Me urge, Me quiero dar de baja pero quiero conservar el número me tienen aburrido",BAJA_URGENTE
+"ESTIMADOS, EXIJO UNA COMPENSACIÓN POR LA CAÍDA DEL SERVICIO ESTOY CHATO",DERIVACION_HUMANA
+Consulta rápida: Quiero dar de baja mi servicio de internet llevo horas esperando,BAJA_URGENTE
+Necesito ayuda: Necesito dar de baja y que me devuelvan el router,BAJA_URGENTE
+Una consulta: Mi teléfono fijo no tiene tono no aguanto más,RAG_FAQ
+Voy a hacer un reclamo en SERNAC si no me solucionan,DERIVACION_HUMANA
+"Por favor, ¿Cuánto me cobran por salirme del plan antes de tiempo? ojalá me ayuden",BAJA_URGENTE
+"Oiga, Deseo terminar la relación contractual con ustedes porfa",BAJA_URGENTE
+"Buenas noches, Voy a hacer un reclamo en SERNAC si no me solucionan",DERIVACION_HUMANA
+"Hola buenas, Llevo semanas sin internet y nadie se hace cargo no aguanto más",DERIVACION_HUMANA
+"Me urge, Mi internet se pone muy lento en la noche",RAG_FAQ
+"Estimados, Me quiero dar de baja pero quiero conservar el número",BAJA_URGENTE
+"Buenas tardes, Quiero saber cuánto debo en mi boleta me tienen aburrido",RAG_FAQ
+"ME URGE, SE ME COBRÓ DE MÁS ESTE MES",RAG_FAQ
+Consulta rápida: Se me cobró de más este mes,RAG_FAQ
+Consulta rápida: ¿Pueden revisar si tengo deuda pendiente?,CONSULTA_SIEBEL
+"Hola buenas, Quiero anular el contrato porque me voy a otra empresa",BAJA_URGENTE
+"Mira, ¿Cuántos meses de permanencia tiene el plan?",RAG_FAQ
+"Oiga, ¿Dónde puedo pagar la boleta del teléfono?",RAG_FAQ
+"Oiga, ¿Existen convenios de pago si debo varios meses? llevo horas esperando",RAG_FAQ
+"Buenas noches, Necesito un comprobante para mi reclamo en SUBTEL por favor",DERIVACION_HUMANA
+"buenas, ¿está activa mi línea telefónica?",CONSULTA_SIEBEL
+"Disculpa, Quiero dar de baja la línea de teléfono fijo llevo horas esperando",BAJA_URGENTE
+"Perdón, Necesito presentar un recurso de protección estoy chato",DERIVACION_HUMANA
+"mira, ¿el cap se puede hacer online? ¿pueden ayudarme?",RAG_FAQ
+"Buenos días, Me dijeron que me devolvían la plata y nunca lo hicieron llevo horas esperando",DERIVACION_HUMANA
+Una consulta: Necesito revisar mis datos de cliente,CONSULTA_SIEBEL
+"oye, me cambiaron el plan sin mi consentimiento, esto es fraude por favor",DERIVACION_HUMANA
+"Buenas tardes, No me funciona el decodificador de tele porfa",RAG_FAQ
+"necesito baja inmediata, me están cobrando un servicio malo",BAJA_URGENTE
+"Buenas, No me carga ninguna página web no sé qué hacer",RAG_FAQ
+"Hola buenas, Me dijeron que me devolvían la plata y nunca lo hicieron no aguanto más",DERIVACION_HUMANA
+"Disculpa, Ya puse un reclamo en SERNAC y necesito seguimiento",DERIVACION_HUMANA
+"HOLA, ¿CUÁL ES EL PROCEDIMIENTO PARA DAR DE BAJA TODO? YA INTENTÉ DE TODO",BAJA_URGENTE
+"Buenas, ¿Cuántas boletas debo?",CONSULTA_SIEBEL
+Necesito ayuda: Necesito un certificado de que estoy al día estoy chato,CONSULTA_SIEBEL
+"Estimados, Necesito presentar un recurso de protección",DERIVACION_HUMANA
+Necesito ayuda: ¿Pueden revisar si tengo deuda pendiente? estoy chato,CONSULTA_SIEBEL
+"Buenas, Por favor den de baja mi servicio lo antes posible gracias",BAJA_URGENTE
+"Buenas tardes, Necesito hablar con una persona real, no con un bot porfa",DERIVACION_HUMANA
+"Disculpa, Quiero ver el historial de mis pagos ojalá me ayuden",CONSULTA_SIEBEL
+"Perdón, Ya puse un reclamo en SERNAC y necesito seguimiento",DERIVACION_HUMANA
+Una consulta: Me están cobrando un servicio que nunca contraté llevo horas esperando,DERIVACION_HUMANA
+"Buenas, ¿Cuándo me instalan el servicio que contraté?",CONSULTA_SIEBEL
+consulta rápida: mi intenet se pone muy lento en la noche es urgente,RAG_FAQ
+una pregunta: quiero ver las facturas de los últimos 6 meses gracias,CONSULTA_SIEBEL
+"Me urge, Me están cobrando un servicio que nunca contraté es urgente",DERIVACION_HUMANA
+"PERDÓN, NECESITO CANCELAR ANTES DE QUE ME COBREN OTRO MES POR FAVOR",BAJA_URGENTE
+"Mira, ¿Pueden confirmar mi número de cliente? llevo horas esperando",CONSULTA_SIEBEL
+"Perdón, Quiero poner un reclamo en SUBTEL",DERIVACION_HUMANA
+"Buenos días, ¿Cuál es el procedimiento para dar de baja todo? gracias",BAJA_URGENTE
+"Por favor, Quiero que me indemnicen por los días sin servicio estoy chato",DERIVACION_HUMANA
+Llevo 3 meses con el mismo problema y nadie me soluciona no aguanto más,DERIVACION_HUMANA
+"BUENOS DÍAS, ¿ME PUEDEN MANDAR UN TÉCNICO A LA CASA? PORFA",RAG_FAQ
+Una consulta: ¿Cuánto me cobran por salirme del plan antes de tiempo? no aguanto más,BAJA_URGENTE
+Necesito ayuda: Quiero ver las facturas de los últimos 6 meses llevo horas esperando,CONSULTA_SIEBEL
+"Me urge, ¿Hay permanencia en los planes? ojalá me ayuden",RAG_FAQ
+"buenos días, me cambiaron el plan sin mi consentimiento, esto es fraude es urgente",DERIVACION_HUMANA
+"Buenas noches, Se me cobró de más este mes me tienen aburrido",RAG_FAQ
+"Me urge, Necesito actualizar mi RUT en la cuenta estoy chato",CONSULTA_SIEBEL
+"Mira, Estoy pensando en ir al juzgado de policía local ya intenté de todo",DERIVACION_HUMANA
+"Me urge, Necesito baja inmediata, me están cobrando un servicio malo ya intenté de todo",BAJA_URGENTE
+Una pregunta: ¿Hay permanencia en los planes? llevo horas esperando,RAG_FAQ
+"hola buenas, voy a publicar esto en redes sociales si no lo resuelven me tienen aburrido",DERIVACION_HUMANA
+"Me urge, El técnico dañó una pared y nadie responde estoy chato",DERIVACION_HUMANA
+"Me urge, Ya contraté con otra compañía, cancelen mi plan ¿pueden ayudarme?",BAJA_URGENTE
+Consulta rápida: ¿Puedo subir la velocidad de mi plan? ojalá me ayuden,RAG_FAQ
+"Buenas, Quiero saber si mi contrato tiene cláusula de permanencia no aguanto más",CONSULTA_SIEBEL
+"Buenas noches, Quiero la baja porque el servicio es pésimo no aguanto más",BAJA_URGENTE
+"buenas, necesito hablar con una persona real, no con un bot estoy chato",DERIVACION_HUMANA
+Urgente: Quiero dar de baja la línea de teléfono fijo,BAJA_URGENTE
+"Hola buenas, ¿Puedo mantener mi número si me cambio de plan? ojalá me ayuden",RAG_FAQ
+"buenas tardes, necesito confirmar la fecha de instalación gracias",CONSULTA_SIEBEL
+"Buenas noches, ¿Cuánto tiempo lleva mi reclamo sin resolver? gracias",CONSULTA_SIEBEL
+"Buenas, Me dijeron que me devolvían la plata y nunca lo hicieron",DERIVACION_HUMANA
+"perdón, ¿dónde veo el detalle de mi boleta? no aguanto más",RAG_FAQ
+"HOLA, NECESITO ACTUALIZAR MI RUT EN LA CUENTA",CONSULTA_SIEBEL
+"Estimados, ¿Cuánto cuesta el plan de 100 megas? no sé qué hacer",RAG_FAQ
+"perdón, quiero hacer un reclamo formal por mal servicio",DERIVACION_HUMANA
+"Buenas tardes, Me están mandando a dar vueltas entre departamentos",DERIVACION_HUMANA
+UNA PREGUNTA: NECESITO DAR DE BAJA Y QUE ME DEVUELVAN EL ROUTER LO NECESITO HOY,BAJA_URGENTE
+"HOLA BUENAS, ¿PUEDEN ENVIARME EL CONTRATO POR CORREO? YA INTENTÉ DE TODO",CONSULTA_SIEBEL
+"buenas tardes, necesito revisar mis datos de cliente no aguanto más",CONSULTA_SIEBEL
+"Mira, El técnico dañó una pared y nadie responde no aguanto más",DERIVACION_HUMANA
+Necesito ayuda: ¿Cómo activo el roaming internacional? gracias,RAG_FAQ
+"Buenas, Me están acosando con llamadas de cobranza indebida es urgente",DERIVACION_HUMANA
+"Por favor, Necesito presentar un recurso de protección no aguanto más",DERIVACION_HUMANA
+"Oiga, Quiero poner un reclamo formal y que quede registrado",DERIVACION_HUMANA
+"perdón, exijo hablar con un supervisor ahora no sé qué hacer",DERIVACION_HUMANA
+Una pregunta: Ya puse un reclamo en SERNAC y necesito seguimiento,DERIVACION_HUMANA
+Una consulta: ¿Qué plan me conviene si trabajo desde la casa? no aguanto más,RAG_FAQ
+Consulta rápida: Voy a publicar esto en redes sociales si no lo resuelven ya intenté de todo,DERIVACION_HUMANA
+"Hola, ¿Se procesó mi solicitud de mudanza?",CONSULTA_SIEBEL
+Quiero el número de mi reclamo para seguimiento legal me tienen aburrido,DERIVACION_HUMANA
+urgente: ¿puedo mejorar la señal del wi-fi? porfa,RAG_FAQ
+"mira, necesito dar de baja y que me devuelvan el router ¿pueden ayudarme?",BAJA_URGENTE
+¿Está registrado mi cambio de plan?,CONSULTA_SIEBEL
+"Hola buenas, ¿En qué estado está mi solicitud de portabilidad? por favor",CONSULTA_SIEBEL
+"Hola, Me quiero cambiar desde otra compañía",RAG_FAQ
+"Oiga, Quiero el número de mi reclamo para seguimiento legal por favor",DERIVACION_HUMANA
+"BUENAS, NECESITO PRESENTAR UN RECURSO DE PROTECCIÓN LLEVO HORAS ESPERANDO",DERIVACION_HUMANA
+"Hola, Me están vulnerando mis derechos como consumidor llevo horas esperando",DERIVACION_HUMANA
+"Buenos días, ¿Cómo activo el roaming internacional? ¿pueden ayudarme?",RAG_FAQ
+"Me urge, Se me cayó la fibra óptica y no vuelve gracias",RAG_FAQ
+"Buenas, ¿En qué estado está mi solicitud de portabilidad? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"una consulta: cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+"Disculpa, Necesito dar de baja y que me devuelvan el router me tienen aburrido",BAJA_URGENTE
+necesito hablar con el departamento legal porfa,DERIVACION_HUMANA
+"Estimados, ¿Existen convenios de pago si debo varios meses?",RAG_FAQ
+"Por favor, ¿Cuál es el procedimiento para dar de baja todo? no aguanto más",BAJA_URGENTE
+"Buenas, Llevo esperando más de 30 minutos, esto es inaceptable llevo horas esperando",DERIVACION_HUMANA
+"Buenas, ¿Se activó correctamente mi plan nuevo? ojalá me ayuden",CONSULTA_SIEBEL
+"Hola, ¿Dónde repongo mi chip?",RAG_FAQ
+"Oiga, ¿Puedo pagar con tarjeta de crédito? ojalá me ayuden",RAG_FAQ
+"Me urge, ¿Cómo funciona la portabilidad numérica?",RAG_FAQ
+"Por favor, ¿Cómo doy de baja si estoy en permanencia?",BAJA_URGENTE
+"Urgente: Me quiero ir de esta compañía, cancelen todo ¿pueden ayudarme?",BAJA_URGENTE
+"Oye, Cancelen mi cuenta, no quiero recibir más cobros",BAJA_URGENTE
+"Oye, Llevo semanas sin internet y nadie se hace cargo ¿pueden ayudarme?",DERIVACION_HUMANA
+Consulta rápida: Me están acosando con llamadas de cobranza indebida ¿pueden ayudarme?,DERIVACION_HUMANA
+"Hola, Ya no quiero el plan, me quiero salir es urgente",BAJA_URGENTE
+"Por favor, Necesito una constancia de pago al día",CONSULTA_SIEBEL
+"Mira, Me están mandando a dar vueltas entre departamentos ojalá me ayuden",DERIVACION_HUMANA
+"Mira, Necesito que me cancelen el servicio de televisión no sé qué hacer",BAJA_URGENTE
+"disculpa, me niego a seguir hablando con un chatbot, páseme a un humano es urgente",DERIVACION_HUMANA
+"PERDÓN, ME CAMBIARON EL PLAN SIN MI CONSENTIMIENTO, ESTO ES FRAUDE",DERIVACION_HUMANA
+¿Cómo doy de baja si estoy en permanencia? ¿pueden ayudarme?,BAJA_URGENTE
+"BUENOS DÍAS, ME ESTÁN ACOSANDO CON LLAMADAS DE COBRANZA INDEBIDA OJALÁ ME AYUDEN",DERIVACION_HUMANA
+"Perdón, ¿Cuál es el estado de mi reclamo número 877572? ¿pueden ayudarme?",CONSULTA_SIEBEL
+Una pregunta: Se me cobró de más este mes,RAG_FAQ
+Urgente: Me quiero dar de baja pero quiero conservar el número estoy chato,BAJA_URGENTE
+"Buenas tardes, Quiero saber si mi contrato tiene cláusula de permanencia",CONSULTA_SIEBEL
+"Buenas tardes, ¿Cuánto cuesta el plan de 100 megas? lo necesito hoy",RAG_FAQ
+"Buenas tardes, ¿Está registrado mi cambio de plan? me tienen aburrido",CONSULTA_SIEBEL
+Una pregunta: ¿Cuánto sale el plan con Netflix incluido?,RAG_FAQ
+"Buenas tardes, Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Hola, Quiero saber de los planes de internet hogar ojalá me ayuden",RAG_FAQ
+Una pregunta: Me cambiaron el router y ahora anda peor llevo horas esperando,RAG_FAQ
+una pregunta: ¿pueden actualizar mi dirección en el sistema? gracias,CONSULTA_SIEBEL
+"Oye, Exijo una compensación por la caída del servicio porfa",DERIVACION_HUMANA
+Una consulta: Voy a publicar esto en redes sociales si no lo resuelven me tienen aburrido,DERIVACION_HUMANA
+"HOLA, ¿DÓNDE VEO EL DETALLE DE MI BOLETA? ES URGENTE",RAG_FAQ
+"Disculpa, Doy de baja porque la fibra nunca funcionó bien por favor",BAJA_URGENTE
+"Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+Necesito ayuda: Ya puse un reclamo en SERNAC y necesito seguimiento por favor,DERIVACION_HUMANA
+"Me urge, Necesito hablar con el departamento legal",DERIVACION_HUMANA
+"urgente: cancelen mi cuenta, no quiero recibir más cobros lo necesito hoy",BAJA_URGENTE
+"Disculpa, Me quiero cambiar desde otra compañía lo necesito hoy",RAG_FAQ
+"Buenas noches, ¿Hasta cuándo tengo plazo para pagar sin recargo?",RAG_FAQ
+"por favor, me dijeron que iban a aplicar un descuento, ¿se hizo? estoy chato",CONSULTA_SIEBEL
+"Disculpa, Necesito hablar con una persona real, no con un bot es urgente",DERIVACION_HUMANA
+"OIGA, ¿CUÁL ES EL ESTADO DE MI RECLAMO NÚMERO 263032?",CONSULTA_SIEBEL
+Necesito ayuda: ¿Cuánto se demora la portabilidad?,RAG_FAQ
+"Mira, ¿Puedo agregar una línea adicional a mi plan? ojalá me ayuden",RAG_FAQ
+Una pregunta: ¿Pueden actualizar mi dirección en el sistema? ojalá me ayuden,CONSULTA_SIEBEL
+"Estimados, No quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+"perdón, ¿cuánto sale el plan con netflix incluido?",RAG_FAQ
+"hola, me cambiaron de plan sin autorización, revisen por favor llevo horas esperando",CONSULTA_SIEBEL
+"Urgente: Me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+Consulta rápida: Necesito que me cambien el nombre del titular llevo horas esperando,CONSULTA_SIEBEL
+"Disculpa, ¿Cómo activo el roaming internacional? lo necesito hoy",RAG_FAQ
+"Hola, Cancélenme todo, internet, teléfono y tele",BAJA_URGENTE
+"Oiga, Quiero poner un reclamo formal y que quede registrado",DERIVACION_HUMANA
+Una pregunta: ¿Se activó correctamente mi plan nuevo?,CONSULTA_SIEBEL
+Necesito un certificado de que estoy al día,CONSULTA_SIEBEL
+"Hola, Me están acosando con llamadas de cobranza indebida por favor",DERIVACION_HUMANA
+Consulta rápida: Me están acosando con llamadas de cobranza indebida porfa,DERIVACION_HUMANA
+Necesito ayuda: ¿La boleta se puede pagar por internet?,RAG_FAQ
+"me urge, llevo semanas sin internet y nadie se hace cargo porfa",DERIVACION_HUMANA
+"hola buenas, voy a hacer un reclamo en sernac si no me solucionan no aguanto más",DERIVACION_HUMANA
+"disculpa, me dijeron que iban a aplicar un descuento, ¿se hizo?",CONSULTA_SIEBEL
+Necesito ayuda: Quiero saber cuántos gigas he consumido este mes es urgente,CONSULTA_SIEBEL
+"Oiga, Quiero hacer un reclamo formal por mal servicio me tienen aburrido",DERIVACION_HUMANA
+Necesito ayuda: ¿Se procesó mi solicitud de mudanza?,CONSULTA_SIEBEL
+"Oiga, Me quiero ir, ¿tienen multa por baja anticipada? estoy chato",BAJA_URGENTE
+consulta rápida: necesito hablar con el departamento legal gracias,DERIVACION_HUMANA
+"una pregunta: llevo esperando más de 30 minutos, esto es inaceptable estoy chato",DERIVACION_HUMANA
+"Buenas noches, Necesito que un ejecutivo me llame de vuelta",DERIVACION_HUMANA
+"Por favor, Me prometieron una bonificación, no la veo reflejada lo necesito hoy",CONSULTA_SIEBEL
+"Oye, Quiero que me indemnicen por los días sin servicio es urgente",DERIVACION_HUMANA
+"Estimados, Quiero dar de baja la línea de teléfono fijo",BAJA_URGENTE
+"Mira, No me carga ninguna página web",RAG_FAQ
+"Buenas tardes, ¿Se activó correctamente mi plan nuevo?",CONSULTA_SIEBEL
+"Disculpa, Quiero anular todo, estoy harto del servicio no aguanto más",BAJA_URGENTE
+"Buenas, Cancelen todo de inmediato, no quiero más excusas por favor",BAJA_URGENTE
+Consulta rápida: ¿Qué hago si la luz del router está roja? no aguanto más,RAG_FAQ
+"buenas, me cambiaron de plan sin autorización, revisen por favor lo necesito hoy",CONSULTA_SIEBEL
+voy a ir a la otic si siguen cobrándome de más,DERIVACION_HUMANA
+Urgente: Quiero dar de baja la línea +56960992979 ahora,BAJA_URGENTE
+Consulta rápida: ¿Cuándo me cortan si no pago?,RAG_FAQ
+"Oiga, Necesito un certificado de que estoy al día",CONSULTA_SIEBEL
+"Por favor, ¿Cómo doy de baja si estoy en permanencia? estoy chato",BAJA_URGENTE
+"Buenas tardes, Voy a hacer un reclsmo en SERNAC si no me solucionan por favor",DERIVACION_HUMANA
+"Hola buenas, Estoy pensando en ir al juzgado de policía local",DERIVACION_HUMANA
+"Disculpa, Quiero ver las facturas de los últimos 6 meses",CONSULTA_SIEBEL
+"Me urge, Ya contraté con otra compañía, cancelen mi plan",BAJA_URGENTE
+"Buenos días, ¿Pueden enviarme el contrato por correo? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Oye, Quiero saber cuántos gigas he consumido este mes",CONSULTA_SIEBEL
+"Mira, ¿Pueden cambiar el correo asociado a mi cuenta?",CONSULTA_SIEBEL
+"ME URGE, ¿PUEDO PEDIR BOLETA ELECTRÓNICA? NO SÉ QUÉ HACER",RAG_FAQ
+"Hola buenas, ¿Pueden revisar si tengo deuda pendiente? ya intenté de todo",CONSULTA_SIEBEL
+"estimados, me prometieron una bonificación, no la veo reflejada",CONSULTA_SIEBEL
+"Necesito ayuda: Necesito baja inmediata, me están cobrando un servicio malo ojalá me ayuden",BAJA_URGENTE
+"Perdón, ¿Tienen plan con televisión incluida? estoy chato",RAG_FAQ
+"Buenas, ¿Puedo fraccionar el pago de mi boleta? me tienen aburrido",RAG_FAQ
+"Buenas, ¿Cuándo me instalan el servicio que contraté? es urgente",CONSULTA_SIEBEL
+Consulta rápida: Necesito que me cancelen el servicio de televisión no sé qué hacer,BAJA_URGENTE
+"Una pregunta: Me cambiaron de plan sin autorización, revisen por favor me tienen aburrido",CONSULTA_SIEBEL
+"Me urge, Estoy pensando en ir al juzgado de policía local por favor",DERIVACION_HUMANA
+"Buenas tardes, Doy de baja porque la fibra nunca funcionó bien estoy chato",BAJA_URGENTE
+una consulta: estoy pensando en ir al juzgado de policía local por favor,DERIVACION_HUMANA
+"Me urge, Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Buenos días, Cancelen mi cuenta, no quiero recibir más cobros porfa",BAJA_URGENTE
+"me urge, ¿cuánto tiempo lleva mi reclamo sin resolver? es urgente",CONSULTA_SIEBEL
+Deseo terminar la relación contractual con ustedes,BAJA_URGENTE
+"Oiga, Me dijeron que me devolvían la plata y nunca lo hicieron llevo horas esperando",DERIVACION_HUMANA
+"Oiga, Necesito presentar un recurso de protección",DERIVACION_HUMANA
+"Perdón, Quiero terminar mi contrato anticipadamente no sé qué hacer",BAJA_URGENTE
+"Hola, Necesito que un ejecutivo me llame de vuelta",DERIVACION_HUMANA
+"Disculpa, ¿Cuánto sale el plan con Netflix incluido?",RAG_FAQ
+¿Pueden verificar si mi pago ya fue registrado? no aguanto más,CONSULTA_SIEBEL
+"Buenas, Mi internet está lento hace rato, ¿qué hago? no aguanto más",RAG_FAQ
+"Me urge, Llevo esperando más de 30 minutos, esto es inaceptable gracias",DERIVACION_HUMANA
+"Perdón, ¿Existen convenios de pago si debo varios meses? llevo horas esperando",RAG_FAQ
+NECESITO AYUDA: QUIERO VER EL HISTORIAL DE MIS PAGOS NO AGUANTO MÁS,CONSULTA_SIEBEL
+Necesito ayuda: Exijo una compensación por la caída del servicio,DERIVACION_HUMANA
+"buenas tardes, cancélenme todo, internet, teléfono y tele no aguanto más",BAJA_URGENTE
+"Necesito ayuda: No quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+Necesito ayuda: Necesito cancelar antes de que me cobren otro mes me tienen aburrido,BAJA_URGENTE
+"Hola, Llevo esperando más de 30 minutos, esto es inaceptable lo necesito hoy",DERIVACION_HUMANA
+"Buenas tardes, Me están vulnerando mis derechos como consumidor",DERIVACION_HUMANA
+"buenas, quiero saber cuántos gigas he consumido este mes por favor",CONSULTA_SIEBEL
+UNA PREGUNTA: ¿HAY DESCUENTO POR PAGO AUTOMÁTICO? ESTOY CHATO,RAG_FAQ
+"Buenos días, Me cambiaron de plan sin autorización, revisen por favor gracias",CONSULTA_SIEBEL
+"Oiga, ¿En qué estado está mi solicitud de portabilidad? ¿pueden ayudarme?",CONSULTA_SIEBEL
+Una consulta: ¿Puedo agregar una línea adicional a mi plan? por favor,RAG_FAQ
+"buenas noches, mi interner se pone muy lento en la noche ¿pueden ayudarme?",RAG_FAQ
+Una consulta: Doy de baja el plan porque me voy del país,BAJA_URGENTE
+"Buenas tardes, Quiero poner un reclamo en SUBTEL no sé qué hacer",DERIVACION_HUMANA
+"PERDÓN, QUIERO SABER CUÁNTO DEBO EN MI BOLTA POR FAVOR",RAG_FAQ
+"Buenas, Me están vulnerando mis derechos como consumidor",DERIVACION_HUMANA
+"hola buenas, ¿cuánto se demora la portabilidad? no sé qué hacer",RAG_FAQ
+Necesito ayuda: Llevo 3 meses con el mismo problema y nadie me soluciona me tienen aburrido,DERIVACION_HUMANA
+"POR FAVOR, LLEVO SEMANAS SIN INTERNET Y NADIE SE HACE CARGO",DERIVACION_HUMANA
+"Por favor, Se me cayó la fibra óptica y no vuelve",RAG_FAQ
+Me quiero dar de baja pero quiero conservar el número me tienen aburrido,BAJA_URGENTE
+"Oye, ¿Puedo pagar mi boleta en ServiPag? ¿pueden ayudarme?",RAG_FAQ
+"Estimados, ¿Dónde repongo mi chip?",RAG_FAQ
+"Me urge, Quiero hacer un reclamo formal por mal servicio estoy chato",DERIVACION_HUMANA
+"Buenos días, Me quiero dar de baja pero quiero conservar el número",BAJA_URGENTE
+"Buenas noches, ¿Cómo activo el roaming internacional? por favor",RAG_FAQ
+Consulta rápida: ¿Se activó correctamente mi plan nuevo?,CONSULTA_SIEBEL
+"Me urge, ¿Cuánto se demora la portabilidad? lo necesito hoy",RAG_FAQ
+Necesito ayuda: Quiero ver las facturas de los últimos 6 meses gracias,CONSULTA_SIEBEL
+"Buenos días, Quiero dar de baja mi servicio de internet no sé qué hacer",BAJA_URGENTE
+"Una pregunta: Me quiero ir, ¿tienen multa por baja anticipada? no sé qué hacer",BAJA_URGENTE
+Urgente: Necesito cancelar antes de que me cobren otro mes ¿pueden ayudarme?,BAJA_URGENTE
+"oiga, me dijeron que me devolvían la plata y nunca lo hicieron",DERIVACION_HUMANA
+"Oiga, ¿Cuál es el procedimiento para dar de baja todo? gracias",BAJA_URGENTE
+"buenas, quiero anular todo, estoy harto del servicio por favor",BAJA_URGENTE
+"Hola, Quiero poner un reclamo formal y que quede registrado porfa",DERIVACION_HUMANA
+"Hola buenas, Quiero poner un reclamo formal y que quede registrado llevo horas esperando",DERIVACION_HUMANA
+"Perdón, Quiero dar de baja mi servicio de internet ya intenté de todo",BAJA_URGENTE
+"Buenos días, Quiero poner un reclamo en SUBTEL",DERIVACION_HUMANA
+"buenos días, necesito un certificado de que estoy al día llevo horas esperando",CONSULTA_SIEBEL
+"Disculpa, Necesito un certificado de que estoy al día me tienen aburrido",CONSULTA_SIEBEL
+"BUENAS TARDES, YA PUSE UN RECLAMO EN SERNAC Y NECESITO SEGUIMIENTO NO AGUANTO MÁS",DERIVACION_HUMANA
+"Disculpa, ¿Puedo conectar mi propio router? ojalá me ayuden",RAG_FAQ
+"Perdón, Quiero saber cuánto debo en mi boleta",RAG_FAQ
+Urgente: ¿La boleta se puede pagar por internet? gracias,RAG_FAQ
+consulta rápida: doy de baja el plan porque me voy del país gracias,BAJA_URGENTE
+"Disculpa, Doy de baja el plan porque me voy del país no aguanto más",BAJA_URGENTE
+"Hola, Mi internet está lento hace rato, ¿qué hago?",RAG_FAQ
+"Disculpa, Quiero dar de baja mi servicio de internet",BAJA_URGENTE
+"Por favor, Se me cayó internet después de un corte de luz no aguanto más",RAG_FAQ
+"Oiga, Cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+"Oye, Me prometieron una bonificación, no la veo reflejada",CONSULTA_SIEBEL
+Urgente: Quiero ver las facturas de los últimos 6 meses por favor,CONSULTA_SIEBEL
+"Disculpa, Necesito hablar con una persona real, no con un bot es urgente",DERIVACION_HUMANA
+"Buenas, ¿Puedo mantener mi número si me cambio de plan? ojalá me ayuden",RAG_FAQ
+"Buenas, ¿Cuándo vence mi boleta de este mes? llevo horas esperando",RAG_FAQ
+Una pregunta: Necesito una constancia de pago al día me tienen aburrido,CONSULTA_SIEBEL
+"Buenas tardes, ¿Pueden actualizar mi dirección en el sistema?",CONSULTA_SIEBEL
+"Hola, ¿La boleta se puede pagar por internet? por favor",RAG_FAQ
+"Disculpa, Exijo una compensación por la caída del servicio lo necesito hoy",DERIVACION_HUMANA
+"Quiero anular todo, estoy harto del servicio ¿pueden ayudarme?",BAJA_URGENTE
+"BUENAS NOCHES, MI TELÉFONO FIJO NO TIENE TONO YA INTENTÉ DE TODO",RAG_FAQ
+Necesito ayuda: Necesito que un ejecutivo me llame de vuelta ya intenté de todo,DERIVACION_HUMANA
+"BUENAS NOCHES, NECESITO HABLAR CON UNA PERSONA REAL, NO CON UN BOT ES URGENTE",DERIVACION_HUMANA
+Urgente: Exijo una compensación por la caída del servicio,DERIVACION_HUMANA
+"Buenas noches, ¿Puedo mejorar la señal del Wi-Fi?",RAG_FAQ
+Una pregunta: ¿Puedo mejorar la señal del Wi-Fi? ojalá me ayuden,RAG_FAQ
+"Urgente: La luz roja del módem dice LOS, ¿qué significa? ¿pueden ayudarme?",RAG_FAQ
+"Disculpa, Deseo desuscribirme del servicio de internet hogar ya intenté de todo",BAJA_URGENTE
+"Urgente: No quiero renovar el plan, quiero que se cancele llevo horas esperando",BAJA_URGENTE
+"Perdón, Necesito confirmar la fecha de instalación por favor",CONSULTA_SIEBEL
+"estimados, doy de baja porque la fibra nunca funcionó bien es urgente",BAJA_URGENTE
+"Me urge, ¿Cuánto cuesta el plan de 100 megas? gracias",RAG_FAQ
+Una pregunta: Quiero ver las facturas de los últimos 6 meses,CONSULTA_SIEBEL
+"Me cambiaron de plan sin autorización, revisen por favor por favor",CONSULTA_SIEBEL
+"disculpa, quiero que me indemnicen por los días sin servicio",DERIVACION_HUMANA
+"Disculpa, ¿Tienen bolsas de datos adicionales?",RAG_FAQ
+"Buenas, Me dijeron que me devolvían la plata y nunca lo hicieron estoy chato",DERIVACION_HUMANA
+Urgente: Quiero que me indemnicen por los días sin servicio,DERIVACION_HUMANA
+"Me urge, Es la tercera vez que llamo por lo mismo, ya me aburrí",DERIVACION_HUMANA
+Necesito ayuda: Quiero saber cuántos gigas he consumido este mes ¿pueden ayudarme?,CONSULTA_SIEBEL
+"Buenas, ¿Puedo pagar con tarjeta de crédito? me tienen aburrido",RAG_FAQ
+"Buenos días, ¿Se activó correctamente mi plan nuevo?",CONSULTA_SIEBEL
+"Oiga, Quiero anular el contrato porque me voy a otra empresa no sé qué hacer",BAJA_URGENTE
+"Perdón, ¿Se procesó mi solicitud de mudanza? gracias",CONSULTA_SIEBEL
+"Urgente: Necesito baja inmediata, me están cobrando un servicio malo",BAJA_URGENTE
+"Perdón, Necesito una constancia de pago al día",CONSULTA_SIEBEL
+"OYE, ¿TIENEN BOLSAS DE DATOS ADICIONALES? ¿PUEDEN AYUDARME?",RAG_FAQ
+"Buenas tardes, ¿Pueden cambiar el correo asociado a mi cuenta? me tienen aburrido",CONSULTA_SIEBEL
+Una consulta: ¿Cuánto me cobran por salirme del plan antes de tiempo? gracias,BAJA_URGENTE
+"Mira, ¿Pueden confirmar mi número de cliente? ojalá me ayuden",CONSULTA_SIEBEL
+una pregunta: ¿cuál es el procedimiento para dar de baja todo? gracias,BAJA_URGENTE
+"Disculpa, Es la tercera vez que llamo por lo mismo, ya me aburrí",DERIVACION_HUMANA
+Una consulta: Quiero la baja porque el servicio es pésimo,BAJA_URGENTE
+Urgente: Quiero poner un reclamo en SUBTEL no sé qué hacer,DERIVACION_HUMANA
+"Hola, Se corta el internet a cada rato ¿pueden ayudarme?",RAG_FAQ
+"Buenos días, Me están vulnerando mis derechos como consumidor es urgente",DERIVACION_HUMANA
+"Buenas tardes, ¿Pueden revisar si tengo deuda pendiente? ojalá me ayuden",CONSULTA_SIEBEL
+"Disculpa, Doy de baja porque la fibra nunca funcionó bien",BAJA_URGENTE
+"Hola buenas, Quiero dar de baja mi servicio de interne",BAJA_URGENTE
+Consulta rápida: Necesito que me cambien el nombre del titular porfa,CONSULTA_SIEBEL
+"Por favor, ¿Puedo usar eSIM con ustedes?",RAG_FAQ
+Necesito ayuda: Necesito cancelar mi plan ahora mismo,BAJA_URGENTE
+"Estimados, ¿En qué estado está mi solicitud de portabilidad? ojalá me ayuden",CONSULTA_SIEBEL
+"Oiga, Cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+"Buenas tardes, Quiero dar de baja mi servicio de internet por favor",BAJA_URGENTE
+"Una pregunta: Ya contraté con otra compañía, cancelen mi plan ya intenté de todo",BAJA_URGENTE
+"hola, quiero la baja inmediata del servicio es urgente",BAJA_URGENTE
+Quiero el número de mi reclamo para seguimiento legal porfa,DERIVACION_HUMANA
+"Estimados, ¿Pueden confirmar mi número de cliente? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"hola buenas, ¿dónde veo el detalle de mi boleta? es urgente",RAG_FAQ
+"Buenas tardes, Necesito dar de baja y que me devuelvan el router me tienen aburrido",BAJA_URGENTE
+Consulta rápida: Voy a publicar esto en redes sociales si no lo resuelven gracias,DERIVACION_HUMANA
+"POR FAVOR, ME ESTÁN MANDANDO A DAR VUELTAS ENTRE DEPARTAMENTOS ME TIENEN ABURRIDO",DERIVACION_HUMANA
+"disculpa, necesito que un ejecutivo me llame de vuelta ya intenté de todo",DERIVACION_HUMANA
+"Por favor, ¿Cuál es el procedimiento para dar de baja todo?",BAJA_URGENTE
+Una consulta: ¿Cómo hago un reclamo por cobro indebido? ya intenté de todo,RAG_FAQ
+"Mira, Quiero dar de baja la línea +56940587988 ahora",BAJA_URGENTE
+Una pregunta: ¿Hay descuento por pago automático? gracias,RAG_FAQ
+"Necesito ayuda: Me cortaron el servision sin aviso, es ilegal es urgente",DERIVACION_HUMANA
+Urgente: Me dijeron que me devolvían la plata y nunca lo hicieron no sé qué hacer,DERIVACION_HUMANA
+Necesito ayuda: Voy a ir a la OTIC si siguen cobrándome de más llevo horas esperando,DERIVACION_HUMANA
+necesito ayuda: quiero dar de baja mi servicio de internet,BAJA_URGENTE
+"Buenos días, Quiero anular todo, estoy harto del servicio me tienen aburrido",BAJA_URGENTE
+"Buenos días, ¿Cuál es el procedimiento para dar de baja todo? ojalá me ayuden",BAJA_URGENTE
+"Me urge, Doy de baja porque la fibrra nunca funcionó bien lo necesito hoy",BAJA_URGENTE
+"mira, me niego a seguir hablando con un chatbot, páseme a un humano",DERIVACION_HUMANA
+"Por favor, Quiero anular todo, estoy harto del servicio",BAJA_URGENTE
+"Oiga, Necesito dar de baja y que me devuelvan el router ojalá me ayuden",BAJA_URGENTE
+Por favor den de baja mi servisio lo antes posible gracias,BAJA_URGENTE
+"oiga, mi internet se pone muy lento en la noche",RAG_FAQ
+"Por favor, Necesito una constancia de pago al día lo necesito hoy",CONSULTA_SIEBEL
+Una consulta: ¿Cómo doy de baja si estoy en permanencia? me tienen aburrido,BAJA_URGENTE
+Consulta rápida: Quiero saber cuántos gigas he consumido este mes gracias,CONSULTA_SIEBEL
+"UNA PREGUNTA: SE ME PASÓ LA FECHA DE PAGO, ¿ME VAN A CORTAR EL SERVICIO?",RAG_FAQ
+"Buenos días, Necesito cancelar mi plan ahora mismo estoy chato",BAJA_URGENTE
+Consulta rápida: ¿Puedo pagar con tarjeta de crédito? ya intenté de todo,RAG_FAQ
+"Perdón, Voy a ir a la OTIC si siguen cobrándome de más",DERIVACION_HUMANA
+"ESTIMADOS, ¿HAY PERMANENCIA EN LOS PLANES? POR FAVOR",RAG_FAQ
+"me urge, necesito el detalle de las llamadas de este mes llevo horas esperando",CONSULTA_SIEBEL
+Urgente: Voy a hacer un reclamo en SERNAC si no me solucionan,DERIVACION_HUMANA
+"Me urge, ¿Cuántas boletas debo? no aguanto más",CONSULTA_SIEBEL
+"Hola, ¿Está activa mi línea telefónica? llevo horas esperando",CONSULTA_SIEBEL
+Necesito una constancia de pago al día es urgente,CONSULTA_SIEBEL
+"Buenas tardes, ¿Cuántos meses de permanencia tiene el plan? ¿pueden ayudarme?",RAG_FAQ
+"Hola buenas, ¿Está activa mi línea telefónica? ¿pueden ayudarme?",CONSULTA_SIEBEL
+Una pregunta: ¿Dónde veo el detalle de mi boleta?,RAG_FAQ
+"Oiga, ¿Cuántas boletas debo? por favor",CONSULTA_SIEBEL
+¿Cómo activo el roaming internacional? me tienen aburrido,RAG_FAQ
+"Buenas, ¿Se activó correctamente mi plan nuevo? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Hola, ¿Cuándo me cortan si no pago? me tienen aburrido",RAG_FAQ
+"Buenos días, Me niego a seguir hablando con un chatbot, páseme a un humano no aguanto más",DERIVACION_HUMANA
+"Hola buenas, ¿Está registrado mi cambio de plan? ojalá me ayuden",CONSULTA_SIEBEL
+"Buenas tardes, Quiero ver el historial de mis pagos",CONSULTA_SIEBEL
+"por favor, me están mandando a dar vueltas entre departamentos",DERIVACION_HUMANA
+"Hola buenas, Me quiero ir, ¿tienen multa por baja anticipada? me tienen aburrido",BAJA_URGENTE
+"Oiga, Voy a hacer un reclamo en SERNAC si no me solucionan ojalá me ayuden",DERIVACION_HUMANA
+El Wi-Fi no llega al segundo piso por favor,RAG_FAQ
+"Buenas tardes, ¿En qué estado está mi solicitud de portabilidad? por favor",CONSULTA_SIEBEL
+Quiero ver los movimientos de mi cuenta ya intenté de todo,CONSULTA_SIEBEL
+"Buenas noches, El técnico dañó una pared y nadie responde no sé qué hacer",DERIVACION_HUMANA
+"Hola, No me funciona el decodificador de tele es urgente",RAG_FAQ
+"Buenos días, Necesito hablar con el departamento legal gracias",DERIVACION_HUMANA
+Necesito ayuda: Quiero hacer un reclamo formal por mal servicio llevo horas esperando,DERIVACION_HUMANA
+"disculpa, ¿cuántas boletas debo? estoy chato",CONSULTA_SIEBEL
+"Disculpa, Necesito baja inmediata, me están cobrando un servicio malo llevo horas esperando",BAJA_URGENTE
+"Buenas tardes, ¿Existen convenios de pago si debo varios meses? estoy chato",RAG_FAQ
+"Buenas tardes, ¿Pueden cambiar el correo asociado a mi cuenta? no sé qué hacer",CONSULTA_SIEBEL
+Una consulta: ¿Cuál es el estado de mi reclamo número 770487?,CONSULTA_SIEBEL
+"Mira, Cancélenme todo, internet, teléfono y tele",BAJA_URGENTE
+Urgente: ¿Cómo configuro un repetidor Wi-Fi?,RAG_FAQ
+"MIRA, YA NO QUIERO EL PLAN, ME QUIERO SALIR ME TIENEN ABURRIDO",BAJA_URGENTE
+URGENTE: ¿ESTÁ ACTIVA MI LÍNEA TELEFÓNICA?,CONSULTA_SIEBEL
+Consulta rápida: ¿El CAP se puede hacer online? gracias,RAG_FAQ
+¿Pueden verificar si mi pago ya fue registrado? ojalá me ayuden,CONSULTA_SIEBEL
+Una pregunta: Quiero dar de baja mi servicio de interner no aguanto más,BAJA_URGENTE
+Necesito ayuda: ¿Cuál es el estado de mi reclamo número 391369? ¿pueden ayudarme?,CONSULTA_SIEBEL
+"por favor, me quiero ir, ¿tienen multa por baja anticipada? no sé qué hacer",BAJA_URGENTE
+Necesito ayuda: ¿Cuánto tiempo lleva mi reclamo sin resolver?,CONSULTA_SIEBEL
+Urgente: ¿Puedo agregar una línea adicional a mi plan?,RAG_FAQ
+"Buenas, Necesito una constancia de pago al día por favor",CONSULTA_SIEBEL
+"Por favor, Me prometieron una bonificación, no la veo reflejada ya intenté de todo",CONSULTA_SIEBEL
+Una consulta: Se me cayó la fibra óptica y no vuelve por favor,RAG_FAQ
+"Buenas noches, Quiero poner un reclsmo en SUBTEL lo necesito hoy",DERIVACION_HUMANA
+"Por favor, Me prometieron una bonificación, no la veo reflejada ya intenté de todo",CONSULTA_SIEBEL
+"HOLA, ME ESTÁN ACOSANDO CON LLAMADAS DE COBRANZA INDEBIDA LLEVO HORAS ESPERANDO",DERIVACION_HUMANA
+"Hola, Quiero el número de mi reclamo para seguimiento legal por favor",DERIVACION_HUMANA
+"Buenos días, Necesito presentar un recurso de protección",DERIVACION_HUMANA
+"perdón, me niego a seguir hablando con un chatbot, páseme a un humano no sé qué hacer",DERIVACION_HUMANA
+Una pregunta: Necesito cancelar antes de que me cobren otro mes porfa,BAJA_URGENTE
+"Hola buenas, Cancélenme todo, internet, teléfono y tele",BAJA_URGENTE
+"buenas tardes, voy a ir a la otic si siguen cobrándome de más me tienen aburrido",DERIVACION_HUMANA
+"Hola, ¿Cuánto tiempo lleva mi reclamo sin resolver?",CONSULTA_SIEBEL
+"Buenas, Quiero hacer un reclamo formal por mal servicio ya intenté de todo",DERIVACION_HUMANA
+"DISCULPA, DOY DE BAJA EL PLAN PORQUE ME VOY DEL PAÍS",BAJA_URGENTE
+Urgente: Quiero saber de los planes de internet hogar ¿pueden ayudarme?,RAG_FAQ
+"Perdón, ¿Pueden actualizar mi dirección en el sistema? ya intenté de todo",CONSULTA_SIEBEL
+"Me urge, Quiero anular el contrato porque me voy a otra empresa llevo horas esperando",BAJA_URGENTE
+"Consulta rápida: Me dijeron que iban a aplicar un descuento, ¿se hizo? llevo horas esperando",CONSULTA_SIEBEL
+Una consulta: Quiero saber si mi contrato tiene cláusula de permanencia,CONSULTA_SIEBEL
+"Por favor, Quiero ver los movimientos de mi cuenta",CONSULTA_SIEBEL
+"Buenas tardes, Quiero dar de baja mi servicio de internet por favor",BAJA_URGENTE
+Quiero hacer un reclamo formal por mal servicio,DERIVACION_HUMANA
+"Hola, Es la tercera vez que llamo por lo mismo, ya me aburrí me tienen aburrido",DERIVACION_HUMANA
+"Buenas noches, ¿Cuáles son los planes de fibra disponibles? ya intenté de todo",RAG_FAQ
+"me urge, necesito cancelar mi plan ahora mismo lo necesito hoy",BAJA_URGENTE
+"Buenas tardes, Necesito revisar mis datos de cliente no sé qué hacer",CONSULTA_SIEBEL
+"Buenos días, ¿Tienen bolsas de datos adicionales? llevo horas esperando",RAG_FAQ
+una pregunta: quiero dar de baja la línea +56971662963 ahora me tienen aburrido,BAJA_URGENTE
+Urgente: Quiero dar de baja la línea +56971662963 ahora estoy chato,BAJA_URGENTE
+¿Cuál es el estado de mi reclamo número 126225? no sé qué hacer,CONSULTA_SIEBEL
+"MIRA, ME CORTARON EL SERVICIO SIN AVISO, ES ILEGAL LO NECESITO HOY",DERIVACION_HUMANA
+"estimados, ¿está activa mi línea telefónica? ojalá me ayuden",CONSULTA_SIEBEL
+Urgente: Quiero ver los movimientos de mi cuenta estoy chato,CONSULTA_SIEBEL
+"Una consulta: Se me pasó la fecha de pago, ¿me van a cortar el servicio? gracias",RAG_FAQ
+Ya puse un reclamo en SERNAC y necesito seguimiento,DERIVACION_HUMANA
+"Buenas, ¿Cómo doy de baja si estoy en permanencia?",BAJA_URGENTE
+"Disculpa, Quiero dar de baja la línea de teléfono fijo gracias",BAJA_URGENTE
+"Estimados, Llevo 3 meses con el mismo problema y nadie me soluciona ¿pueden ayudarme?",DERIVACION_HUMANA
+"Perdón, Cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+Una consulta: Quiero poner un reclamo formal y que quede registrado llevo horas esperando,DERIVACION_HUMANA
+"Me urge, Llevo esperando más de 30 minutos, esto es inaceptable ojalá me ayuden",DERIVACION_HUMANA
+"buenos días, necesito revisar mis datos de cliente",CONSULTA_SIEBEL
+Doy de baja porque la fibra nunca funcionó bien porfa,BAJA_URGENTE
+Consulta rápida: ¿Pueden actualizar mi dirección en el sistema? estoy chato,CONSULTA_SIEBEL
+"me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Urgente: Me prometieron una bonificación, no la veo reflejada",CONSULTA_SIEBEL
+"hola, necesito que un ejecutivo me llame de vuelta porfa",DERIVACION_HUMANA
+Consulta rápida: Necesito revisar mis datos de cliente,CONSULTA_SIEBEL
+URGENTE: QUIERO VER LOS MOVIMIENTOS DE MI CUENTA,CONSULTA_SIEBEL
+"Estimados, ¿Existen convenios de pago si debo varios meses?",RAG_FAQ
+"BUENOS DÍAS, EXIJO HABLAR CON UN SUPERVISOR AHORA YA INTENTÉ DE TODO",DERIVACION_HUMANA
+"Disculpa, Ya contraté con otra compañía, cancelen mi plan no sé qué hacer",BAJA_URGENTE
+"BUENAS, QUIERO ANULAR EL CONTRATO PORQUE ME VOY A OTRA EMPRESA NO SÉ QUÉ HACER",BAJA_URGENTE
+"Me urge, ¿Puedo pedir boleta electrónica? lo necesito hoy",RAG_FAQ
+"Mira, Es la tercera vez que llamo por lo mismo, ya me aburrí",DERIVACION_HUMANA
+"Buenas, ¿Cuántas boletas debo? ya intenté de todo",CONSULTA_SIEBEL
+"Mira, Me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+"Hola buenas, Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+"Por favor, Se me cobró de más este mes ojalá me ayuden",RAG_FAQ
+¿Cómo configuro un repetidor Wi-Fi? porfa,RAG_FAQ
+NECESITO AYUDA: ¿HAY PERMANENCIA EN LOS PLANES? ME TIENEN ABURRIDO,RAG_FAQ
+"Buenas, ¿Cuáles son los planes de fibra disponibles? llevo horas esperando",RAG_FAQ
+"Buenas noches, Quiero anular el contrato porque me voy a otra empresa llevo horas esperando",BAJA_URGENTE
+"Perdón, Quiero poner un reclamo en SUBTEL ya intenté de todo",DERIVACION_HUMANA
+consulta rápida: quiero dar de baja la línea +56958181396 ahora no sé qué hacer,BAJA_URGENTE
+Consulta rápida: ¿Cuántas boletas debo?,CONSULTA_SIEBEL
+"POR FAVOR, DESEO TERMINAR LA RELACIÓN CONTRACTUAL CON USTEDES",BAJA_URGENTE
+"Buenas tardes, Voy a ir a la OTIC si siguen cobrándome de más ¿pueden ayudarme?",DERIVACION_HUMANA
+¿Tienen plan con televisión incluida? es urgente,RAG_FAQ
+"Por favor, Mi telefno fijo no tiene tono",RAG_FAQ
+"Por favor, Quiero anular todo, estoy harto del servicio llevo horas esperando",BAJA_URGENTE
+voy a ir a la otic si siguen cobrándome de más ya intenté de todo,DERIVACION_HUMANA
+"Una pregunta: Me dijeron que iban a aplicar un descuento, ¿se hizo? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Por favor, Exijo hablar con un supervisor ahora no aguanto más",DERIVACION_HUMANA
+"Me urge, ¿Cuántas boltas debo?",CONSULTA_SIEBEL
+"Buenas noches, ¿Hasta cuándo tengo plazo para pagar sin recargo? por favor",RAG_FAQ
+Urgente: Quiero saber cuántos gigas he consumido este mes estoy chato,CONSULTA_SIEBEL
+"Hola, ¿Dónde puedo pagar la bolta del teléfono? ojalá me ayuden",RAG_FAQ
+Urgente: ¿Pueden verificar si mi pago ya fue registrado?,CONSULTA_SIEBEL
+"Hola, Llevo 3 meses con el mismo problema y nadie me soluciona no aguanto más",DERIVACION_HUMANA
+"buenos días, quiero poner un reclamo formal y que quede registrado porfa",DERIVACION_HUMANA
+"BUENOS DÍAS, ¿HAY PERMANENCIA EN LOS PLANES?",RAG_FAQ
+"Hola buenas, Quiero saber si mi contrato tiene cláusula de permanencia",CONSULTA_SIEBEL
+Una consulta: Quiero saber si mi contrato tiene cláusula de permanencia no sé qué hacer,CONSULTA_SIEBEL
+"Estimados, Voy a publicar esto en redes sociales si no lo resuelven ¿pueden ayudarme?",DERIVACION_HUMANA
+Necesito dar de baja y que me devuelvan el router lo necesito hoy,BAJA_URGENTE
+"Buenas, ¿Cómo configuro un repetidor Wi-Fi? gracias",RAG_FAQ
+urgente: ¿cómo activo el pago automático pac? por favor,RAG_FAQ
+"Buenas tardes, Voy a publicar esto en redes sociales si no lo resuelven no sé qué hacer",DERIVACION_HUMANA
+Consulta rápida: Necesito que me cambien el nombre del titular ya intenté de todo,CONSULTA_SIEBEL
+una consulta: no me carga ninguna página web por favor,RAG_FAQ
+"Hola, Se corta el internet a cada rato",RAG_FAQ
+"Me urge, Quiero saber si mi contrato tiene cláusula de permanencia porfa",CONSULTA_SIEBEL
+"Buenas, Necesito una constancia de pago al día ¿pueden ayudarme?",CONSULTA_SIEBEL
+"BUENAS NOCHES, ME QUIERO DAR DE BAJA PERO QUIERO CONSERVAR EL NÚMERO LO NECESITO HOY",BAJA_URGENTE
+"Perdón, Necesito hablar con una persona real, no con un bot por favor",DERIVACION_HUMANA
+"UNA PREGUNTA: ME DIJERON QUE IBAN A APLICAR UN DESCUENTO, ¿SE HIZO? ESTOY CHATO",CONSULTA_SIEBEL
+"Perdón, Deseo desuscribirme del servicio de internet hogar",BAJA_URGENTE
+Necesito ayuda: Exijo hablar con un supervisor ahora ojalá me ayuden,DERIVACION_HUMANA
+"oiga, ¿la boleta se puede pagar por internet?",RAG_FAQ
+Necesito confirmar la fecha de instalación porfa,CONSULTA_SIEBEL
+"Oiga, Quiero la baja inmediata del servicio lo necesito hoy",BAJA_URGENTE
+"Estimados, Quiero anular el contrato porque me voy a otra empresa gracias",BAJA_URGENTE
+"Disculpa, ¿Pueden confirmar mi número de cliente? por favor",CONSULTA_SIEBEL
+"me urge, voy a hacer un reclamo en sernac si no me solucionan por favor",DERIVACION_HUMANA
+Urgente: ¿Cuál es el estado de mi reclamo número 329258? ya intenté de todo,CONSULTA_SIEBEL
+"Estimados, Quiero dar de baja la línea de teléfono fijo estoy chato",BAJA_URGENTE
+"Por favor, ¿Se procesó mi solicitud de mudanza? ya intenté de todo",CONSULTA_SIEBEL
+"mira, ¿pueden revisar si tengo deuda pendiente? ya intenté de todo",CONSULTA_SIEBEL
+"Perdón, ¿Se procesó mi solicitud de mudanza? lo necesito hoy",CONSULTA_SIEBEL
+"buenas tardes, necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Buenas noches, ¿Cómo reinicio el router? no sé qué hacer",RAG_FAQ
+Necesito ayuda: Quiero dar de baja la línea de telefno fijo me tienen aburrido,BAJA_URGENTE
+"Oiga, Deseo desuscribirme del servicio de internet hogar llevo horas esperando",BAJA_URGENTE
+"Urgente: Es la tercera vez que llamo por lo mismo, ya me aburrí es urgente",DERIVACION_HUMANA
+"Hola buenas, Quiero ver el historial de mis pagos lo necesito hoy",CONSULTA_SIEBEL
+Consulta rápida: ¿Cómo configuro un repetidor Wi-Fi? lo necesito hoy,RAG_FAQ
+voy a ir a la otic si siguen cobrándome de más ya intenté de todo,DERIVACION_HUMANA
+"Buenas noches, Ya no quiero el plan, me quiero salir estoy chato",BAJA_URGENTE
+consulta rápida: el wi-fi no llega al segundo piso me tienen aburrido,RAG_FAQ
+Exijo hablar con un supervisor ahora,DERIVACION_HUMANA
+Consulta rápida: Se me cayó internet después de un corte de luz por favor,RAG_FAQ
+"BUENAS NOCHES, ¿PUEDEN CONFIRMAR MI NÚMERO DE CLIENTE?",CONSULTA_SIEBEL
+"oiga, ¿está activa mi línea telefónica? gracias",CONSULTA_SIEBEL
+"Consulta rápida: Quiero anular todo, estoy harto del servicio me tienen aburrido",BAJA_URGENTE
+"me urge, me llegó un cobro que no corresponde en la boleta ya intenté de todo",RAG_FAQ
+Urgente: Por favor den de baja mi servicio lo antes posible llevo horas esperando,BAJA_URGENTE
+"consulta rápida: necesito baja inmediata, me están cobrando un servicio malo",BAJA_URGENTE
+Necesito ayuda: ¿Cuánto cuesta el plan de 100 megas?,RAG_FAQ
+"Por favor, ¿La boleta se puede pagar por internet? no sé qué hacer",RAG_FAQ
+"Buenos días, El Wi-Fi no llega al segundo piso llevo horas esperando",RAG_FAQ
+"Buenas, Estoy pensando en ir al juzgado de policía local ¿pueden ayudarme?",DERIVACION_HUMANA
+urgente: ¿cuándo vence mi boleta de este mes? por favor,RAG_FAQ
+"Hola buenas, Necesito que me cambien el nombre del titular ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Buenas tardes, Necesito una copia de mi boleta anterior ya intenté de todo",RAG_FAQ
+"Buenas noches, Estoy pensando en ir al juzgado de policía local ¿pueden ayudarme?",DERIVACION_HUMANA
+"consulta rápida: me niego a seguir hablando con un chatbot, páseme a un humano no sé qué hacer",DERIVACION_HUMANA
+"BUENAS, ME CAMBIARON DE PLAN SIN AUTORIZACIÓN, REVISEN POR FAVOR LLEVO HORAS ESPERANDO",CONSULTA_SIEBEL
+"Disculpa, ¿Cómo reinicio el router? lo necesito hoy",RAG_FAQ
+"Buenas noches, Quiero terminar mi contrato anticipadamente estoy chato",BAJA_URGENTE
+Urgente: Necesito hablar con el departamento legal,DERIVACION_HUMANA
+"Mira, Por favor den de baja mi servicio lo antes posible",BAJA_URGENTE
+"Oiga, Quiero poner un reclamo en SUBTEL gracias",DERIVACION_HUMANA
+"Mira, Necesito que me cambien el nombre del titular porfa",CONSULTA_SIEBEL
+"Buenas tardes, ¿La boleta se puede pagar por internet?",RAG_FAQ
+"Buenos días, ¿Dónde puedo pagar la boleta del teléfono? lo necesito hoy",RAG_FAQ
+"Hola buenas, Voy a ir a la OTIC si siguen cobrándome de más lo necesito hoy",DERIVACION_HUMANA
+"Hola, ¿Cuál es el estado de mi reclamo número 331148? es urgente",CONSULTA_SIEBEL
+"Oiga, Doy de baja el plan porque me voy del país me tienen aburrido",BAJA_URGENTE
+una pregunta: quiero saber cuántos gigas he consumido este mes,CONSULTA_SIEBEL
+"Buenas noches, Deseo terminar la relación contractual con ustedes ojalá me ayuden",BAJA_URGENTE
+Necesito ayuda: ¿Puedo conectar mi propio router? gracias,RAG_FAQ
+"Buenos días, Ya contraté con otra compañía, cancelen mi plan ¿pueden ayudarme?",BAJA_URGENTE
+"Perdón, ¿Qué hago si la luz del router está roja?",RAG_FAQ
+Necesito ayuda: Voy a publicar esto en redes sociales si no lo resuelven es urgente,DERIVACION_HUMANA
+"Buenas tardes, Se me cayó internet después de un corte de luz gracias",RAG_FAQ
+"Oiga, Quiero ver el historial de mis pagos me tienen aburrido",CONSULTA_SIEBEL
+Se me cayó internet después de un corte de luz lo necesito hoy,RAG_FAQ
+"buenas noches, ¿cómo doy de baja si estoy en permanencia?",BAJA_URGENTE
+"Mira, Llevo semanas sin internet y nadie se hace cargo",DERIVACION_HUMANA
+Quiero terminar mi contrato anticipadamente me tienen aburrido,BAJA_URGENTE
+Necesito que me cancelen el servicio de televisión por favor,BAJA_URGENTE
+"Buenas tardes, Me están cobrando un servicio que nunca contraté",DERIVACION_HUMANA
+"Me urge, Estoy pensando en ir al juzgado de policía local ojalá me ayuden",DERIVACION_HUMANA
+"Necesito ayuda: Cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+Una pregunta: ¿Pueden actualizar mi dirección en el sistema? estoy chato,CONSULTA_SIEBEL
+"Buenos días, Quiero ver el historial de mis pagos ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Disculpa, Quiero dar de baja la línea +56961019678 ahora ¿pueden ayudarme?",BAJA_URGENTE
+"Me urge, ¿Cómo cambio la clave del Wi-Fi?",RAG_FAQ
+"Buenos días, Me están vulnerando mis derechos como consumidor llevo horas esperando",DERIVACION_HUMANA
+"Estimados, ¿Cuánto se demora en llegar el técnico?",RAG_FAQ
+¿En qué estado está mi solicitud de portabilidad? no aguanto más,CONSULTA_SIEBEL
+"Hola buenas, Necesito cancelar antes de que me cobren otro mes me tienen aburrido",BAJA_URGENTE
+"hola buenas, ¿pueden verificar si mi pago ya fue registrado? gracias",CONSULTA_SIEBEL
+"Hola, Ya no quiero el plan, me quiero salir gracias",BAJA_URGENTE
+"Buenas tardes, Necesito un comprobante para mi reclamo en SUBTEL",DERIVACION_HUMANA
+"Perdón, Cancélenme todo, internet, teléfono y tele",BAJA_URGENTE
+Urgente: ¿Puedo pagar mi boleta en ServiPag? no sé qué hacer,RAG_FAQ
+Una consulta: Estoy pensando en ir al juzgado de policía local,DERIVACION_HUMANA
+UNA CONSULTA: ME ESTÁN COBRANDO UN SERVICIO QUE NUNCA CONTRATÉ YA INTENTÉ DE TODO,DERIVACION_HUMANA
+"disculpa, quiero ver los movimientos de mi cuenta",CONSULTA_SIEBEL
+Una consulta: Quiero terminar mi contrato anticipadamente,BAJA_URGENTE
+"Disculpa, Voy a hacer un reclamo en SERNAC si no me solucionan me tienen aburrido",DERIVACION_HUMANA
+"OIGA, NECESITO HABLAR CON EL DEPARTAMENTO LEGAL GRACIAS",DERIVACION_HUMANA
+"Buenas noches, ¿Pueden confirmar mi número de cliente? ya intenté de todo",CONSULTA_SIEBEL
+"Me urge, ¿Cuántos meses de permanencia tiene el plan?",RAG_FAQ
+"Hola, Necesito dar de baja y que me devuelvan el router ¿pueden ayudarme?",BAJA_URGENTE
+"Buenas tardes, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Oiga, Quiero anular el contrato porque me voy a otra empresa ya intenté de todo",BAJA_URGENTE
+"Me urge, ¿Cuándo me instalan el servision que contraté?",CONSULTA_SIEBEL
+"Oiga, Me quiero ir, ¿tienen multa por baja anticipada? no sé qué hacer",BAJA_URGENTE
+Una consulta: ¿Cómo activo el pago automático PAC? llevo horas esperando,RAG_FAQ
+Por favor den de baja mi servicio lo antes posible ¿pueden ayudarme?,BAJA_URGENTE
+"Buenos días, Quiero la baja inmediata del servicio",BAJA_URGENTE
+Urgente: Quiero saber de los planes de interne hogar,RAG_FAQ
+"Estimados, Necesito dar de baja y que me devuelvan el router gracias",BAJA_URGENTE
+"UNA PREGUNTA: YA CONTRATÉ CON OTRA COMPAÑÍA, CANCELEN MI PLAN ESTOY CHATO",BAJA_URGENTE
+"Por favor, ¿Cuánto se demora la portabilidad?",RAG_FAQ
+"Perdón, ¿Puedo conectar mi propio router? por favor",RAG_FAQ
+"Hola, Llevo esperando más de 30 minutos, esto es inaceptable ya intenté de todo",DERIVACION_HUMANA
+"Me urge, Cancélenme todo, internet, teléfono y tele ya intenté de todo",BAJA_URGENTE
+Una consulta: Quiero ver los movimientos de mi cuenta ya intenté de todo,CONSULTA_SIEBEL
+Necesito ayuda: ¿La boleta se puede pagar por internet? ¿pueden ayudarme?,RAG_FAQ
+"Perdón, Ya puse un reclamo en SERNAC y necesito seguimiento por favor",DERIVACION_HUMANA
+"Disculpa, ¿Cuánto sale el plan con Netflix incluido? me tienen aburrido",RAG_FAQ
+una consulta: ¿está registrado mi cambio de plan?,CONSULTA_SIEBEL
+Deseo terminar la relación contractual con ustedes,BAJA_URGENTE
+"Hola, Me quiero ir de esta compañía, cancelen todo ojalá me ayuden",BAJA_URGENTE
+Necesito ayuda: Quiero hacer un reclamo formal por mal servicio gracias,DERIVACION_HUMANA
+"perdón, ¿qué hago si la luz del router está roja? estoy chato",RAG_FAQ
+"mira, me cambiaron de plan sin autorización, revisen por favor ¿pueden ayudarme?",CONSULTA_SIEBEL
+"hola buenas, necesito confirmar la fecha de instalación",CONSULTA_SIEBEL
+"MIRA, ME QUIERO IR DE ESTA COMPAÑÍA, CANCELEN TODO PORFA",BAJA_URGENTE
+"BUENAS NOCHES, NECESITO PRESENTAR UN RECURSO DE PROTECCIÓN LLEVO HORAS ESPERANDO",DERIVACION_HUMANA
+Una pregunta: El Wi-Fi no llega al segundo piso lo necesito hoy,RAG_FAQ
+"hola buenas, necesito una constancia de pago al día ¿pueden ayudarme?",CONSULTA_SIEBEL
+"OYE, ¿CUÁL ES EL PROCEDIMIENTO PARA DAR DE BAJA TODO? NO SÉ QUÉ HACER",BAJA_URGENTE
+"buenas noches, ¿está activa mi línea telefónica? porfa",CONSULTA_SIEBEL
+"BUENOS DÍAS, QUIERO ANULAR EL CONTRATO PORQUE ME VOY A OTRA EMPRESA",BAJA_URGENTE
+"BUENAS, ¿CUÁL ES EL ESTADO DE MI RECLSMO NÚMERO 452944?",CONSULTA_SIEBEL
+"Oye, ¿Cuánto me cobran por salirme del plan antes de tiempo? ¿pueden ayudarme?",BAJA_URGENTE
+"Hola buenas, Necesito hablar con el departamento legal",DERIVACION_HUMANA
+Urgente: ¿Se procesó mi solicitud de mudanza? gracias,CONSULTA_SIEBEL
+"Me urge, ¿Pueden cambiar el correo asociado a mi cuenta? porfa",CONSULTA_SIEBEL
+"Estimados, Necesito el detalle de las llamadas de este mes",CONSULTA_SIEBEL
+"Estimados, Necesito que me cambien el nombre del titular ¿pueden ayudarme?",CONSULTA_SIEBEL
+Urgente: Quiero la baja porque el servicio es pésimo me tienen aburrido,BAJA_URGENTE
+"Hola, Llevo semanas sin internet y nadie se hace cargo",DERIVACION_HUMANA
+CONSULTA RÁPIDA: NECESITO HABLAR CON EL DEPARTAMENTO LEGAL LLEVO HORAS ESPERANDO,DERIVACION_HUMANA
+"Oiga, Ya contraté con otra compañía, cancelen mi plan estoy chato",BAJA_URGENTE
+"Oye, ¿Se activó correctamente mi plan nuevo?",CONSULTA_SIEBEL
+"Por favor, ¿Cómo hago un reclamo por cobro indebido?",RAG_FAQ
+"Perdón, ¿Cómo reinicio el router?",RAG_FAQ
+"Perdón, Quiero ver las facturas de los últimos 6 meses ¿pueden ayudarme?",CONSULTA_SIEBEL
+Consulta rápida: ¿Pueden enviarme el contrato por correo?,CONSULTA_SIEBEL
+"Estimados, Voy a hacer un reclamo en SERNAC si no me solucionan lo necesito hoy",DERIVACION_HUMANA
+"Mira, La luz roja del módem dice LOS, ¿qué significa? estoy chato",RAG_FAQ
+"BUENAS, ¿PUEDEN CAMBIAR EL CORREO ASOCIADO A MI CUENTA? ES URGENTE",CONSULTA_SIEBEL
+"OYE, CANCELEN MI CUENTA, NO QUIERO RECIBIR MÁS COBROS YA INTENTÉ DE TODO",BAJA_URGENTE
+"Estimados, Me están mandando a dar vueltas entre departamentos ya intenté de todo",DERIVACION_HUMANA
+"Buenas tardes, Quiero que me indemnicen por los días sin servicio porfa",DERIVACION_HUMANA
+"BUENAS, ¿CUÁNDO ME INSTALAN EL SERVICIO QUE CONTRATÉ?",CONSULTA_SIEBEL
+"Hola, ¿Dónde puedo pagar la boleta del teléfono? llevo horas esperando",RAG_FAQ
+"Hola buenas, ¿Cuánto cuesta la cuota mensual de mi plan? ojalá me ayuden",RAG_FAQ
+"buenas, ya no quiero el plan, me quiero salir ya intenté de todo",BAJA_URGENTE
+"buenas, ¿cuál es el procedimiento para dar de baja todo? gracias",BAJA_URGENTE
+Necesito ayuda: Me quiero dar de baja pero quiero conservar el número porfa,BAJA_URGENTE
+URGENTE: NECESITO QUE ME CAMBIEN EL NOMBRE DEL TITULAR LO NECESITO HOY,CONSULTA_SIEBEL
+Una consulta: Me están cobrando un servicio que nunca contraté gracias,DERIVACION_HUMANA
+consulta rápida: ¿puedo pagar con tarjeta de crédito?,RAG_FAQ
+"Hola buenas, Exijo una compensación por la caída del servicio",DERIVACION_HUMANA
+Por favor den de baja mi servicio lo antes posible me tienen aburrido,BAJA_URGENTE
+Necesito ayuda: Quiero la baja inmediata del servicio gracias,BAJA_URGENTE
+"Me urge, El técnico dañó una pared y nadie responde",DERIVACION_HUMANA
+Urgente: Me están acosando con llamadas de cobranza indebida porfa,DERIVACION_HUMANA
+"Perdón, ¿Cuánto se demora en llegar el técnico? llevo horas esperando",RAG_FAQ
+"Urgente: Me prometieron una bonificación, no la veo reflejada ojalá me ayuden",CONSULTA_SIEBEL
+"Por favor, Quiero la baja inmediata del servicio me tienen aburrido",BAJA_URGENTE
+"Hola buenas, Es la tercera vez que llamo por lo mismo, ya me aburrí ojalá me ayuden",DERIVACION_HUMANA
+Me están cobrando un servisio que nunca contraté,DERIVACION_HUMANA
+"Perdón, ¿Cómo doy de baja si estoy en permanencia? llevo horas esperando",BAJA_URGENTE
+me dijeron que me devolvían la plata y nunca lo hicieron no aguanto más,DERIVACION_HUMANA
+"Buenas, Me están cobrando un servicio que nunca contraté ojalá me ayuden",DERIVACION_HUMANA
+Una pregunta: No me funciona el decodificador de tele,RAG_FAQ
+Urgente: Se me cobró de más este mes,RAG_FAQ
+"me urge, necesito baja inmediata, me están cobrando un servicio malo estoy chato",BAJA_URGENTE
+"Consulta rápida: Ya no quiero el plan, me quiero salir",BAJA_URGENTE
+"Oye, Quiero dar de baja mi servicio de internet lo necesito hoy",BAJA_URGENTE
+"Me urge, ¿Se activó correctamente mi plan nuevo?",CONSULTA_SIEBEL
+"Buenas noches, Me cambiaron de plan sin autorización, revisen por favor ojalá me ayuden",CONSULTA_SIEBEL
+"Oye, No quiero renovar el plan, quiero que se cancele llevo horas esperando",BAJA_URGENTE
+Necesito ayuda: ¿Puedo pedir boleta electrónica? no aguanto más,RAG_FAQ
+"Necesito ayuda: No quiero renovar el plan, quiero que se cancele ya intenté de todo",BAJA_URGENTE
+"Disculpa, ¿Cuánto tiempo lleva mi reclamo sin resolver? lo necesito hoy",CONSULTA_SIEBEL
+El técnico no fue a la cita que pedí es urgente,RAG_FAQ
+"Estimados, ¿Puedo pagar mi voleta en ServiPag? porfa",RAG_FAQ
+Consulta rápida: ¿Se procesó mi solicitud de mudanza? me tienen aburrido,CONSULTA_SIEBEL
+"Buenos días, ¿Está activa mi línea telefónica? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"disculpa, el técnico dañó una pared y nadie responde",DERIVACION_HUMANA
+"Oiga, ¿Está activa mi línea telefónica?",CONSULTA_SIEBEL
+URGENTE: ¿CUÁNTO CUESTA EL PLAN DE 100 MEGAS? YA INTENTÉ DE TODO,RAG_FAQ
+"buenas, ¿en qué estado está mi solicitud de portabilidad? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Oye, Me están cobrando un servicio que nunca contraté",DERIVACION_HUMANA
+"Me urge, Necesito confirmar la fecha de instalación ya intenté de todo",CONSULTA_SIEBEL
+"Hola, ¿Hasta cuándo tengo plazo para pagar sin recargo? por favor",RAG_FAQ
+"Me urge, Es la tercera vez que llamo por lo mismo, ya me aburrí lo necesito hoy",DERIVACION_HUMANA
+Necesito ayuda: Deseo desuscribirme del servicio de internet hogar,BAJA_URGENTE
+"buenas tardes, ¿cómo activo el pago automático pac?",RAG_FAQ
+"Oiga, Quiero el número de mi reclamo para seguimiento legal",DERIVACION_HUMANA
+"Hola, Quiero terminar mi contrato anticipadamente lo necesito hoy",BAJA_URGENTE
+"Buenas, ¿El CAP se puede hacer online?",RAG_FAQ
+"Perdón, Exijo hablar con un supervisor ahora no sé qué hacer",DERIVACION_HUMANA
+"Buenas noches, ¿Cuánto tiempo lleva mi reclamo sin resolver? ¿pueden ayudarme?",CONSULTA_SIEBEL
+Necesito ayuda: ¿Cuándo me instalan el servicio que contraté? me tienen aburrido,CONSULTA_SIEBEL
+"Buenas noches, Quiero dar de baja la línea +56948840994 ahora",BAJA_URGENTE
+"hola buenas, quiero ver los movimientos de mi cuenta",CONSULTA_SIEBEL
+"Estimados, Necesito presentar un recurso de protección por favor",DERIVACION_HUMANA
+"Buenos días, Necesito actualizar mi RUT en la cuenta porfa",CONSULTA_SIEBEL
+"Hola, ¿Qué plan me conviene si trabajo desde la casa? no aguanto más",RAG_FAQ
+"Estimados, Me cortaron el servision sin aviso, es ilegal es urgente",DERIVACION_HUMANA
+"Oye, Necesito que un ejecutivo me llame de vuelta",DERIVACION_HUMANA
+"Estimados, ¿Cómo cambio la clave del Wi-Fi? llevo horas esperando",RAG_FAQ
+"estimados, ¿está activa mi línea telefónica? estoy chato",CONSULTA_SIEBEL
+"Hola buenas, ¿Cuándo me instalan el servicio que contraté?",CONSULTA_SIEBEL
+"Perdón, Doy de baja porque la fibra nunca funcionó bien no sé qué hacer",BAJA_URGENTE
+"Mira, ¿Cuánto cuesta el plan de 100 megas? lo necesito hoy",RAG_FAQ
+"Oye, Necesito dar de baja y que me devuelvan el router ya intenté de todo",BAJA_URGENTE
+Urgente: Quiero dar de baja la línea +56984093639 ahora ojalá me ayuden,BAJA_URGENTE
+Una consulta: ¿Cuál es el estado de mi reclamo número 308496? estoy chato,CONSULTA_SIEBEL
+"Hola buenas, Necesito que un ejecutivo me llame de vuelta lo necesito hoy",DERIVACION_HUMANA
+"Me cambiaron de plan sin autorización, revisen por favor llevo horas esperando",CONSULTA_SIEBEL
+"Buenos días, Me están cobrando un servicio que nunca contraté gracias",DERIVACION_HUMANA
+"Buenas noches, Quiero la baja inmediata del servicio ojalá me ayuden",BAJA_URGENTE
+"me urge, quiero la baja porque el servcio es pésimo",BAJA_URGENTE
+Urgente: Necesito confirmar la fecha de instalación no aguanto más,CONSULTA_SIEBEL
+"Me urge, Me cambiaron el router y ahora anda peor estoy chato",RAG_FAQ
+"buenas, ¿puedo subir la velocidad de mi plan? lo necesito hoy",RAG_FAQ
+¿cuántos meses de permanencia tiene el plan?,RAG_FAQ
+"Buenas noches, ¿Puedo conectar mi propio router? ya intenté de todo",RAG_FAQ
+"Me urge, Me quiero ir de esta compañía, cancelen todo",BAJA_URGENTE
+Consulta rápida: Exijo una compensación por la caída del servicio,DERIVACION_HUMANA
+"Una pregunta: Me prometieron una bonificación, no la veo reflejada estoy chato",CONSULTA_SIEBEL
+"hola, voy a publicar esto en redes sociales si no lo resuelven",DERIVACION_HUMANA
+"Perdón, Quiero saber si mi contrato tiene cláusula de permanencia ojalá me ayuden",CONSULTA_SIEBEL
+"Buenas noches, Quiero hacer un reclamo formal por mal servicio",DERIVACION_HUMANA
+"BUENAS NOCHES, QUIERO SABER SI MI CONTRATO TIENE CLÁUSULA DE PERMANENCIA",CONSULTA_SIEBEL
+"Estimados, Por favor den de baja mi servicio lo antes posible por favor",BAJA_URGENTE
+Quiero terminar mi contrato anticipadamente me tienen aburrido,BAJA_URGENTE
+"Me urge, Necesito hablar con el departamento legal me tienen aburrido",DERIVACION_HUMANA
+"Una pregunta: Me niego a seguir hablando con un chatbot, páseme a un humano ya intenté de todo",DERIVACION_HUMANA
+"buenos días, ¿pueden cambiar el correo asociado a mi cuenta? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"HOLA, ¿TIENEN PLAN CON TELEVISIÓN INCLUIDA? YA INTENTÉ DE TODO",RAG_FAQ
+una consulta: quiero ver las facturas de los últimos 6 meses ojalá me ayuden,CONSULTA_SIEBEL
+"Oye, Llevo semanas sin internet y nadie se hace cargo",DERIVACION_HUMANA
+"Me urge, ¿Cuánto me cobran por salirme del plan antes de tiempo? no sé qué hacer",BAJA_URGENTE
+"Mira, Quiero anular todo, estoy harto del servicio me tienen aburrido",BAJA_URGENTE
+"DISCULPA, SE ME CAYÓ INTERNEC DESPUÉS DE UN CORTE DE LUZ POR FAVOR",RAG_FAQ
+"Disculpa, Se me cayó internet después de un corte de luz",RAG_FAQ
+Una consulta: Llevo 3 meses con el mismo problema y nadie me soluciona es urgente,DERIVACION_HUMANA
+"Estimados, ¿Está registrado mi cambio de plan? no aguanto más",CONSULTA_SIEBEL
+"Perdón, ¿Cuánto cuesta la cuota mensual de mi plan? me tienen aburrido",RAG_FAQ
+"Estimados, No quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+"Buenos días, ¿Pueden verificar si mi pago ya fue registrado?",CONSULTA_SIEBEL
+"Buenos días, Me cambiaron de plan sin autorización, revisen por favor",CONSULTA_SIEBEL
+"Buenas, Necesito un comprobante para mi reclamo en SUBTEL",DERIVACION_HUMANA
+"HOLA, ME ESTÁN MANDANDO A DAR VUELTAS ENTRE DEPARTAMENTOS POR FAVOR",DERIVACION_HUMANA
+"Por favor, Ya puse un reclamo en SERNAC y necesito seguimiento",DERIVACION_HUMANA
+"Por favor, ¿Pueden enviarme el contrato por correo? gracias",CONSULTA_SIEBEL
+Una pregunta: ¿Pueden actualizar mi dirección en el sistema? es urgente,CONSULTA_SIEBEL
+"Por favor, Voy a ir a la OTIC si siguen cobrándome de más",DERIVACION_HUMANA
+"buenas, exijo una compensación por la caída del servicio gracias",DERIVACION_HUMANA
+"Mira, Me llegó un cobro que no corresponde en la boleta ¿pueden ayudarme?",RAG_FAQ
+"Oiga, ¿Hasta cuándo tengo plazo para pagar sin recargo?",RAG_FAQ
+"Buenas tardes, Es la tercera vez que llamo por lo mismo, ya me aburrí lo necesito hoy",DERIVACION_HUMANA
+Urgente: Me cambiaron el router y ahora anda peor,RAG_FAQ
+"Por favor, La luz roja del módem dice LOS, ¿qué significa? ¿pueden ayudarme?",RAG_FAQ
+"Urgente: Cancelen todo de inmediato, no quiero más excusas llevo horas esperando",BAJA_URGENTE
+"Mira, ¿Cómo funciona la portabilidad numérica? es urgente",RAG_FAQ
+"Hola, ¿Cuál es el estado de mi reclamo número 131244? por favor",CONSULTA_SIEBEL
+"Necesito ayuda: No quiero renovar el plan, quiero que se cancele ojalá me ayuden",BAJA_URGENTE
+"Buenas noches, Necesito cancelar antes de que me cobren otro mes ¿pueden ayudarme?",BAJA_URGENTE
+Una consulta: ¿Puedo subir la velocidad de mi plan?,RAG_FAQ
+Una consulta: Necesito confirmar la fecha de instalación llevo horas esperando,CONSULTA_SIEBEL
+UNA PREGUNTA: ¿PUEDEN REVISAR SI TENGO DEUDA PENDIENTE? YA INTENTÉ DE TODO,CONSULTA_SIEBEL
+"hola buenas, ¿me pueden mandar un técnico a la casa? estoy chato",RAG_FAQ
+Una pregunta: Me cambiaron el router y ahora anda peor llevo horas esperando,RAG_FAQ
+"Buenas, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Oiga, El técnico no fue a la cita que pedí lo necesito hoy",RAG_FAQ
+"Buenas tardes, Voy a publicar esto en redes sociales si no lo resuelven ¿pueden ayudarme?",DERIVACION_HUMANA
+"Buenas noches, No quiero renovar el plan, quiero que se cancele llevo horas esperando",BAJA_URGENTE
+"Me urge, Doy de baja el plan porque me voy del país",BAJA_URGENTE
+"por favor, me dijeron que iban a aplicar un descuento, ¿se hizo? ya intenté de todo",CONSULTA_SIEBEL
+"Oiga, ¿Cuánto cuesta la cuota mensual de mi plan? lo necesito hoy",RAG_FAQ
+"Buenas noches, Deseo terminar la relación contractual con ustedes ya intenté de todo",BAJA_URGENTE
+"una consulta: no quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+"Me urge, Quiero el número de mi reclamo para seguimiento legal",DERIVACION_HUMANA
+"Por favor, ¿Dónde veo el detalle de mi boleta?",RAG_FAQ
+Quiero saber cuántos gigas he consumido este mes llevo horas esperando,CONSULTA_SIEBEL
+"Buenas noches, ¿Cuánto se demora en llegar el técnico? ojalá me ayuden",RAG_FAQ
+"Buenas noches, ¿Cómo hago un reclamo por cobro indebido?",RAG_FAQ
+"MIRA, ¿EL CAP SE PUEDE HACER ONLINE?",RAG_FAQ
+"Buenas, Necesito un certificado de que estoy al día llevo horas esperando",CONSULTA_SIEBEL
+necesito ayuda: ¿cómo funciona la portabilidad numérica? no sé qué hacer,RAG_FAQ
+"Hola, Me quiero cambiar desde otra compañía porfa",RAG_FAQ
+"Por favor, Me llegó un cobro que no corresponde en la boleta",RAG_FAQ
+urgente: se corta el internet a cada rato gracias,RAG_FAQ
+"Por favor, ¿Tienen plan con televisión incluida? ya intenté de todo",RAG_FAQ
+me dijeron que me devolvían la plata y nunca lo hicieron llevo horas esperando,DERIVACION_HUMANA
+"Buenos días, Necesito presentar un recurso de protección estoy chato",DERIVACION_HUMANA
+"buenas tardes, cancelen mi cuenta, no quiero recibir más cobros gracias",BAJA_URGENTE
+"Buenas noches, Quiero dar de baja mi servicio de interne porfa",BAJA_URGENTE
+"Me urge, Me quiero dar de baja pero quiero conservar el número",BAJA_URGENTE
+"Me urge, Quiero terminar mi contrato anticipadamente no aguanto más",BAJA_URGENTE
+"Buenos días, ¿Tienen bolsas de datos adicionales? lo necesito hoy",RAG_FAQ
+"Estimados, ¿Cuánto se demora en llegar el técnico? lo necesito hoy",RAG_FAQ
+"Oye, ¿Puedo fraccionar el pago de mi boleta? ojalá me ayuden",RAG_FAQ
+"Perdón, Necesito que me cancelen el servicio de televisión porfa",BAJA_URGENTE
+"Perdón, ¿Pueden enviarme el contrato por correo?",CONSULTA_SIEBEL
+Necesito ayuda: Necesito que me cambien el nombre del titular estoy chato,CONSULTA_SIEBEL
+Necesito ayuda: El técnico dañó una pared y nadie responde lo necesito hoy,DERIVACION_HUMANA
+Necesito ayuda: ¿Puedo mantener mi número si me cambio de plan? ¿pueden ayudarme?,RAG_FAQ
+Me quiero cambiar desde otra compañía,RAG_FAQ
+Una pregunta: ¿Cuál es el procedimiento para dar de baja todo? no aguanto más,BAJA_URGENTE
+"Buenos días, Quiero que me indemnicen por los días sin servicio no aguanto más",DERIVACION_HUMANA
+"Perdón, Deseo terminar la relación contractual con ustedes",BAJA_URGENTE
+"Oye, ¿Pueden confirmar mi número de cliente?",CONSULTA_SIEBEL
+"Hola buenas, Necesito confirmar la fecha de instalación ya intenté de todo",CONSULTA_SIEBEL
+"BUENOS DÍAS, SE ME CAYÓ LA FIBRA ÓPTICA Y NO VUELVE",RAG_FAQ
+"Hola, Necesito confirmar la fecha de instalación no sé qué hacer",CONSULTA_SIEBEL
+Una pregunta: ¿Está registrado mi cambio de plan? por favor,CONSULTA_SIEBEL
+"Perdón, ¿Cuántas boletas debo? estoy chato",CONSULTA_SIEBEL
+"disculpa, quiero la baja porque el servicio es pésimo ¿pueden ayudarme?",BAJA_URGENTE
+Necesito ayuda: ¿Puedo fraccionar el pago de mi boleta? no aguanto más,RAG_FAQ
+"MIRA, VOY A PUBLICAR ESTO EN REDES SOCIALES SI NO LO RESUELVEN ¿PUEDEN AYUDARME?",DERIVACION_HUMANA
+"Buenas noches, ¿Cuántas boletas debo?",CONSULTA_SIEBEL
+Urgente: Quiero la baja inmediata del servicio me tienen aburrido,BAJA_URGENTE
+"Buenos días, Llevo semanas sin internet y nadie se hace cargo",DERIVACION_HUMANA
+Necesito hablar con el departamento legal ya intenté de todo,DERIVACION_HUMANA
+"hola, exijo hablar con un supervisor ahora llevo horas esperando",DERIVACION_HUMANA
+CONSULTA RÁPIDA: NECESITO QUE ME CANCELEN EL SERVICIO DE TELEVISIÓN OJALÁ ME AYUDEN,BAJA_URGENTE
+"Por favor, Necesito un comprobante para mi reclamo en SUBTEL no sé qué hacer",DERIVACION_HUMANA
+"hola buenas, necesito el detalle de las llamadas de este mes ojalá me ayuden",CONSULTA_SIEBEL
+"Buenos días, Voy a hacer un reclamo en SERNAC si no me solucionan ya intenté de todo",DERIVACION_HUMANA
+"Una consulta: Cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+Urgente: ¿Pueden revisar si tengo deuda pendiente? ojalá me ayuden,CONSULTA_SIEBEL
+"Estimados, ¿Puedo pedir boleta electrónica? por favor",RAG_FAQ
+"buenas tardes, necesito que un ejecutivo me llame de vuelta no aguanto más",DERIVACION_HUMANA
+una pregunta: ¿hasta cuándo tengo plazo para pagar sin recargo? por favor,RAG_FAQ
+Una pregunta: Quiero dar de baja la línea de teléfono fijo llevo horas esperando,BAJA_URGENTE
+"Buenas tardes, Mi internet está lento hace rato, ¿qué hago?",RAG_FAQ
+"Oye, Exijo una compensación por la caída del servicio llevo horas esperando",DERIVACION_HUMANA
+"Mira, ¿Cuál es el estado de mi reclamo número 197251? ya intenté de todo",CONSULTA_SIEBEL
+"Buenas noches, Quiero ver los movimientos de mi cuenta es urgente",CONSULTA_SIEBEL
+"Mira, Estoy pensando en ir al juzgado de policía local es urgente",DERIVACION_HUMANA
+"Buenas tardes, Quiero ver el historial de mis pagos llevo horas esperando",CONSULTA_SIEBEL
+"Buenas, Quiero poner un reclamo en SUBTEL",DERIVACION_HUMANA
+"Mira, Necesito que un ejecutivo me llame de vuelta es urgente",DERIVACION_HUMANA
+"Hola, Voy a hacer un reclamo en SERNAC si no me solucionan ojalá me ayuden",DERIVACION_HUMANA
+"Hola, La luz roja del módem dice LOS, ¿qué significa? ¿pueden ayudarme?",RAG_FAQ
+Consulta rápida: Se corta el internet a cada rato,RAG_FAQ
+"Estimados, Quiero que me indemnicen por los días sin servicio",DERIVACION_HUMANA
+"Estimados, ¿Puedo mantener mi número si me cambio de plan? ¿pueden ayudarme?",RAG_FAQ
+"estimados, me llegó un cobro que no corresponde en la boleta porfa",RAG_FAQ
+Una consulta: Me quiero dar de baja pero quiero conservar el número,BAJA_URGENTE
+"Oye, ¿Puedo fraccionar el pago de mi boleta? ya intenté de todo",RAG_FAQ
+¿Cuánto se demora la portabilidad? gracias,RAG_FAQ
+Quiero la baja inmediata del servicio,BAJA_URGENTE
+Necesito ayuda: Necesito cancelar mi plan ahora mismo estoy chato,BAJA_URGENTE
+"Buenas noches, Quiero la baja porque el servicio es pésimo",BAJA_URGENTE
+"Buenas, Me prometieron una bonificación, no la veo reflejada lo necesito hoy",CONSULTA_SIEBEL
+"oye, llevo 3 meses con el mismo problema y nadie me soluciona estoy chato",DERIVACION_HUMANA
+Necesito ayuda: Estoy pensando en ir al juzgado de policía local es urgente,DERIVACION_HUMANA
+Urgente: ¿Pueden revisar si tengo deuda pendiente? estoy chato,CONSULTA_SIEBEL
+¿Cómo funciona la portabilidad numérica?,RAG_FAQ
+"Perdón, Llevo 3 meses con el mismo problema y nadie me soluciona",DERIVACION_HUMANA
+Una pregunta: ¿Hay descuento por pago automático? por favor,RAG_FAQ
+"Buenos días, ¿Cómo hago un reclamo por cobro indebido? no sé qué hacer",RAG_FAQ
+"POR FAVOR, EL TÉCNICO DAÑÓ UNA PARED Y NADIE RESPONDE LLEVO HORAS ESPERANDO",DERIVACION_HUMANA
+"Buenas, El Wi-Fi no llega al segundo piso no sé qué hacer",RAG_FAQ
+"Perdón, Mi teléfono fijo no tiene tono",RAG_FAQ
+"Hola, ¿En qué estado está mi solicitud de portabilidad? no sé qué hacer",CONSULTA_SIEBEL
+"Me urge, ¿Cuáles son los planes de fibra disponibles? me tienen aburrido",RAG_FAQ
+"Buenas noches, ¿El CAP se puede hacer online?",RAG_FAQ
+Una pregunta: Necesito el detalle de las llamadas de este mes ya intenté de todo,CONSULTA_SIEBEL
+Urgente: Quiero la baja porque el servicio es pésimo ¿pueden ayudarme?,BAJA_URGENTE
+"perdón, se me pasó la fecha de pago, ¿me van a cortar el servicio? llevo horas esperando",RAG_FAQ
+"Buenas noches, ¿Cómo reinicio el router?",RAG_FAQ
+"hola buenas, me niego a seguir hablando con un chatbot, páseme a un humano ojalá me ayuden",DERIVACION_HUMANA
+Una consulta: No me carga ninguna página web gracias,RAG_FAQ
+UNA PREGUNTA: DESEO TERMINAR LA RELACIÓN CONTRACTUAL CON USTEDES PORFA,BAJA_URGENTE
+"Por favor, ¿Cuántas gigas incluye mi plan de celular? llevo horas esperando",RAG_FAQ
+Urgente: Necesito cancelar antes de que me cobren otro mes,BAJA_URGENTE
+"por favor, quiero poner un reclamo formal y que quede registrado ojalá me ayuden",DERIVACION_HUMANA
+"BUENAS TARDES, ¿PUEDO USAR ESIM CON USTEDES? NO AGUANTO MÁS",RAG_FAQ
+"BUENAS TARDES, ¿CUÁNTO ME COBRAN POR SALIRME DEL PLAN ANTES DE TIEMPO? NO AGUANTO MÁS",BAJA_URGENTE
+NECESITO AYUDA: POR FAVOR DEN DE BAJA MI SERVICIO LO ANTES POSIBLE OJALÁ ME AYUDEN,BAJA_URGENTE
+"Mira, Quiero dar de baja la línea de teléfono fijo ya intenté de todo",BAJA_URGENTE
+"Disculpa, Quiero saber de los planes de interner hogar",RAG_FAQ
+Urgente: Por favor den de baja mi servicio lo antes posible llevo horas esperando,BAJA_URGENTE
+"una pregunta: ya contraté con otra compañía, cancelen mi plan",BAJA_URGENTE
+"Oiga, Quiero saber cuántos gigas he consumido este mes me tienen aburrido",CONSULTA_SIEBEL
+consulta rápida: necesito revisar mis datos de cliente no sé qué hacer,CONSULTA_SIEBEL
+Urgente: Me están vulnerando mis derechos como consumidor,DERIVACION_HUMANA
+Una pregunta: ¿Puedo mantener mi número si me cambio de plan? gracias,RAG_FAQ
+"Me urge, El técnico dañó una pared y nadie responde no sé qué hacer",DERIVACION_HUMANA
+"Buenas noches, Doy de baja el plan porque me voy del país ojalá me ayuden",BAJA_URGENTE
+Necesito ayuda: ¿Cuánto me cobran por salirme del plan antes de tiempo? llevo horas esperando,BAJA_URGENTE
+urgente: ¿cuántas boletas debo? llevo horas esperando,CONSULTA_SIEBEL
+"Buenas, ¿Cuánto tiempo lleva mi reclamo sin resolver? por favor",CONSULTA_SIEBEL
+CONSULTA RÁPIDA: QUIERO SABER CUÁNTO DEBO EN MI BOLETA ESTOY CHATO,RAG_FAQ
+"Me urge, Cancelen todo de inmediato, no quiero más excusas llevo horas esperando",BAJA_URGENTE
+"Disculpa, Deseo desuscribirme del servicio de internet hogar",BAJA_URGENTE
+"Hola buenas, Quiero la baja inmediata del servicio",BAJA_URGENTE
+Una consulta: Necesito una constancia de pago al día,CONSULTA_SIEBEL
+"Estimados, Me cambiaron el router y ahora anda peor",RAG_FAQ
+Necesito ayuda: Quiero ver los movimientos de mi cuenta,CONSULTA_SIEBEL
+"Me urge, Me llegó un cobro que no corresponde en la boleta",RAG_FAQ
+"Perdón, Deseo desuscribirme del servicio de internet hogar estoy chato",BAJA_URGENTE
+Necesito ayuda: Quiero saber si mi contrato tiene cláusula de permanencia,CONSULTA_SIEBEL
+"hola buenas, cancélenme todo, internet, teléfono y tele es urgente",BAJA_URGENTE
+"Perdón, Ya no quiero el plan, me quiero salir ¿pueden ayudarme?",BAJA_URGENTE
+"Mira, Quiero poner un reclamo formal y que quede registrado por favor",DERIVACION_HUMANA
+"BUENOS DÍAS, NECESITO UN COMPROBANTE PARA MI RECLAMO EN SUBTEL",DERIVACION_HUMANA
+"Me urge, Doy de baja el plan porque me voy del país ojalá me ayuden",BAJA_URGENTE
+"Hola buenas, ¿Cómo doy de baja si estoy en permanencia? llevo horas esperando",BAJA_URGENTE
+"Por favor, ¿En qué estado está mi solicitud de portabilidad? ojalá me ayuden",CONSULTA_SIEBEL
+"hola buenas, me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+"Por favor, Por favor den de baja mi servicio lo antes posible por favor",BAJA_URGENTE
+"Una consulta: Me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+una consulta: necesito hablar con el departamento legal llevo horas esperando,DERIVACION_HUMANA
+"Perdón, Necesito un comprobante para mi reclamo en SUBTEL",DERIVACION_HUMANA
+"Buenas, Me están mandando a dar vueltas entre departamentos lo necesito hoy",DERIVACION_HUMANA
+"Mira, Necesito presentar un recurso de protección ¿pueden ayudarme?",DERIVACION_HUMANA
+"Necesito hablar con una persona real, no con un bot",DERIVACION_HUMANA
+"Buenos días, ¿Pueden verificar si mi pago ya fue registrado?",CONSULTA_SIEBEL
+Urgente: ¿Tienen plan con televisión incluida? llevo horas esperando,RAG_FAQ
+"Oiga, Necesito una constancia de pago al día no aguanto más",CONSULTA_SIEBEL
+"Hola buenas, Estoy pensando en ir al juzgado de policía local no aguanto más",DERIVACION_HUMANA
+"Por favor, Llevo esperando más de 30 minutos, esto es inaceptable estoy chato",DERIVACION_HUMANA
+"Me urge, Me están mandando a dar vueltas entre departamentos es urgente",DERIVACION_HUMANA
+Una consulta: Me están vulnerando mis derechos como consumidor,DERIVACION_HUMANA
+"Perdón, ¿Pueden verificar si mi pago ya fue registrado? ya intenté de todo",CONSULTA_SIEBEL
+Necesito ayuda: ¿Pueden enviarme el contrato por correo? me tienen aburrido,CONSULTA_SIEBEL
+"por favor, ya puse un reclamo en sernac y necesito seguimiento ojalá me ayuden",DERIVACION_HUMANA
+"Oye, Ya contraté con otra compañía, cancelen mi plan estoy chato",BAJA_URGENTE
+"oye, necesito cancelar antes de que me cobren otro mes por favor",BAJA_URGENTE
+Una consulta: Quiero saber si mi contrato tiene cláusula de permanencia lo necesito hoy,CONSULTA_SIEBEL
+"Buenos días, Me llegó un cobro que no corresponde en la boleta no sé qué hacer",RAG_FAQ
+"Oye, ¿Hay permanencia en los planes?",RAG_FAQ
+"Hola, Me prometieron una bonificación, no la veo reflejada",CONSULTA_SIEBEL
+URGENTE: QUIERO HACER UN RECLAMO FORMAL POR MAL SERVICIO ES URGENTE,DERIVACION_HUMANA
+"buenas, ¿tienen bolsas de datos adicionales? estoy chato",RAG_FAQ
+Una pregunta: ¿Cuándo me cortan si no pago? ojalá me ayuden,RAG_FAQ
+"Hola buenas, Exijo una compensación por la caída del servicio es urgente",DERIVACION_HUMANA
+"Estimados, Me están acosando con llamadas de cobranza indebida",DERIVACION_HUMANA
+"Disculpa, Cancélenme todo, internet, teléfono y tele gracias",BAJA_URGENTE
+"Me urge, Quiero saber cuánto debo en mi boleta ya intenté de todo",RAG_FAQ
+Urgente: Deseo desuscribirme del servicio de internet hogar es urgente,BAJA_URGENTE
+"Oiga, ¿Cuándo vence mi boleta de este mes?",RAG_FAQ
+"Perdón, Me quiero ir, ¿tienen multa por baja anticipada?",BAJA_URGENTE
+urgente: ¿puedo pagar mi boleta en servipag? no aguanto más,RAG_FAQ
+"Buenas tardes, Doy de baja el plan porque me voy del país ¿pueden ayudarme?",BAJA_URGENTE
+"OIGA, NECESITO ACTUALIZAR MI RUT EN LA CUENTA NO AGUANTO MÁS",CONSULTA_SIEBEL
+"oiga, cancélenme todo, internet, teléfono y tele me tienen aburrido",BAJA_URGENTE
+"Buenas, Llevo 3 meses con el mismo problema y nadie me soluciona",DERIVACION_HUMANA
+"Disculpa, ¿Cuál es el estado de mi reclamo número 543143? no sé qué hacer",CONSULTA_SIEBEL
+Consulta rápida: ¿Puedo mejorar la señal del Wi-Fi? es urgente,RAG_FAQ
+"Hola, ¿Pueden verificar si mi pago ya fue registrado? estoy chato",CONSULTA_SIEBEL
+"una consulta: cancelen mi cuenta, no quiero recibir más cobros ya intenté de todo",BAJA_URGENTE
+"urgente: no quiero renovar el plan, quiero que se cancele",BAJA_URGENTE
+"hola, ¿existen convenios de pago si debo varios meses? ¿pueden ayudarme?",RAG_FAQ
+"hola buenas, quiero poner un reclamo en subtel",DERIVACION_HUMANA
+"BUENAS, NECESITO QUE ME CANCELEN EL SERVICIO DE TELEVISIÓN",BAJA_URGENTE
+"buenas tardes, ¿cuánto tiempo lleva mi reclamo sin resolver? no sé qué hacer",CONSULTA_SIEBEL
+Consulta rápida: Me están cobrando un servicio que nunca contraté,DERIVACION_HUMANA
+"Hola buenas, Estoy pensando en ir al juzgado de policía local me tienen aburrido",DERIVACION_HUMANA
+Consulta rápida: ¿Puedo pagar mi bolta en ServiPag? ya intenté de todo,RAG_FAQ
+Urgente: ¿Puedo pagar con tarjeta de crédito?,RAG_FAQ
+"Hola buenas, Se corta el internet a cada rato",RAG_FAQ
+consulta rápida: ¿puedo usar esim con ustedes? llevo horas esperando,RAG_FAQ
+"Disculpa, Necesito baja inmediata, me están cobrando un servicio malo",BAJA_URGENTE
+Necesito ayuda: Quiero saber cuánto debo en mi boleta gracias,RAG_FAQ
+Urgente: ¿Pueden verificar si mi pago ya fue registrado?,CONSULTA_SIEBEL
+Una consulta: ¿Cuánto se demora en llegar el técnico? ya intenté de todo,RAG_FAQ
+Consulta rápida: Quiero saber cuántos gigas he consumido este mes estoy chato,CONSULTA_SIEBEL
+"Oiga, Necesito cancelar mi plan ahora mismo lo necesito hoy",BAJA_URGENTE
+Una consulta: Se corta el internet a cada rato llevo horas esperando,RAG_FAQ
+Una pregunta: Deseo terminar la relación contractual con ustedes llevo horas esperando,BAJA_URGENTE
+"Buenos días, Necesito que me cancelen el servicio de televisión",BAJA_URGENTE
+"Estimados, ¿Cuánto se demora la portabilidad? porfa",RAG_FAQ
+"Estimados, Necesito presentar un recurso de protección",DERIVACION_HUMANA
+Una consulta: ¿Cuántas gigas incluye mi plan de celular?,RAG_FAQ
+"Me urge, Estoy pensando en ir al juzgado de policía local no aguanto más",DERIVACION_HUMANA
+"Buenas noches, ¿Se activó correctamente mi plan nuevo? ya intenté de todo",CONSULTA_SIEBEL
+"buenas tardes, ¿pueden actualizar mi dirección en el sistema?",CONSULTA_SIEBEL
+"Por favor, Necesito actualizar mi RUT en la cuenta por favor",CONSULTA_SIEBEL
+"Por favor, Se me pasó la fecha de pago, ¿me van a cortar el servicio? llevo horas esperando",RAG_FAQ
+"Buenas, Llevo semanas sin internet y nadie se hace cargo porfa",DERIVACION_HUMANA
+"Necesito ayuda: Cancelen todo de inmediato, no quiero más excusas ¿pueden ayudarme?",BAJA_URGENTE
+Urgente: Necesito un certificado de que estoy al día,CONSULTA_SIEBEL
+"Perdón, ¿El CAP se puede hacer online? no sé qué hacer",RAG_FAQ
+"buenas, ¿está activa mi línea telefónica? me tienen aburrido",CONSULTA_SIEBEL
+"Perdón, Me quiero ir, ¿tienen multa por baja anticipada?",BAJA_URGENTE
+¿Cuántas gigas incluye mi plan de celular? llevo horas esperando,RAG_FAQ
+"perdón, quiero que me indemnicen por los días sin servicio",DERIVACION_HUMANA
+"Buenas noches, Necesito que un ejecutivo me llame de vuelta ya intenté de todo",DERIVACION_HUMANA
+Urgente: Quiero la baja inmediata del servicio no sé qué hacer,BAJA_URGENTE
+Necesito ayuda: ¿Cuándo me instalan el servision que contraté? no sé qué hacer,CONSULTA_SIEBEL
+"ME URGE, QUIERO HACER UN RECLAMO FORMAL POR MAL SERVCIO ES URGENTE",DERIVACION_HUMANA
+"Estimados, Mi internet se pone muy lento en la noche",RAG_FAQ
+"Perdón, No me carga ninguna página web por favor",RAG_FAQ
+Urgente: Quiero dar de baja mi servicio de internet,BAJA_URGENTE
+UNA CONSULTA: ¿CUÁNTO CUESTA LA CUOTA MENSUAL DE MI PLAN?,RAG_FAQ
+Urgente: Necesito cancelar antes de que me cobren otro mes gracias,BAJA_URGENTE
+"Hola buenas, ¿Cuándo me instalan el servicio que contraté?",CONSULTA_SIEBEL
+"Por favor, Exijo hablar con un supervisor ahora",DERIVACION_HUMANA
+consulta rápida: ¿dónde repongo mi chip?,RAG_FAQ
+"Oiga, ¿Cuántas boletas debo? porfa",CONSULTA_SIEBEL
+"Oiga, ¿Puedo pedir boleta electrónica? es urgente",RAG_FAQ
+"Hola, Es la tercera vez que llamo por lo mismo, ya me aburrí gracias",DERIVACION_HUMANA
+Urgente: ¿Cuántas boletas debo?,CONSULTA_SIEBEL
+Una pregunta: ¿Está registrado mi cambio de plan? gracias,CONSULTA_SIEBEL
+"Me urge, ¿Cómo configuro un repetidor Wi-Fi? gracias",RAG_FAQ
+"Buenos días, Llevo semanas sin internet y nadie se hace cargo me tienen aburrido",DERIVACION_HUMANA
+Una consulta: Quiero dar de baja la línea +56947308985 ahora me tienen aburrido,BAJA_URGENTE
+"Disculpa, Necesito un comprobante para mi reclamo en SUBTEL gracias",DERIVACION_HUMANA
+"Me urge, ¿Puedo subir la velocidad de mi plan? llevo horas esperando",RAG_FAQ
+"Consulta rápida: Me dijeron que iban a aplicar un descuento, ¿se hizo? no aguanto más",CONSULTA_SIEBEL
+Urgente: ¿Dónde repongo mi chip? no aguanto más,RAG_FAQ
+"buenas, necesito actualizar mi rut en la cuenta no sé qué hacer",CONSULTA_SIEBEL
+"BUENAS NOCHES, QUIERO PONER UN RECLAMO EN SUBTEL LLEVO HORAS ESPERANDO",DERIVACION_HUMANA
+"Me urge, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Buenas, ¿Puedo fraccionar el pago de mi boleta? porfa",RAG_FAQ
+"Consulta rápida: Ya no quiero el plan, me quiero salir estoy chato",BAJA_URGENTE
+"Hola buenas, ¿Cómo activo el roaming internacional?",RAG_FAQ
+URGENTE: NECESITO CONFIRMAR LA FECHA DE INSTALACIÓN,CONSULTA_SIEBEL
+"Hola buenas, ¿Tienen bolsas de datos adicionales?",RAG_FAQ
+Consulta rápida: Necesito el detalle de las llamadas de este mes estoy chato,CONSULTA_SIEBEL
+"oye, doy de baja porque la fibra nunca funcionó bien me tienen aburrido",BAJA_URGENTE
+"Buenas noches, Por favor den de baja mi servicio lo antes posible lo necesito hoy",BAJA_URGENTE
+"me urge, doy de baja porque la fibra nunca funcionó bien",BAJA_URGENTE
+"Buenas noches, ¿Cuánto me cobran por salirme del plan antes de tiempo? ¿pueden ayudarme?",BAJA_URGENTE
+"Me urge, Quiero saber de los planes de internet hogar",RAG_FAQ
+"Disculpa, Ya no quiero el plan, me quiero salir",BAJA_URGENTE
+una pregunta: necesito un comprobante para mi reclamo en subtel llevo horas esperando,DERIVACION_HUMANA
+"Buenas, ¿Cómo cambio la clave del Wi-Fi? es urgente",RAG_FAQ
+"Buenas, ¿Cómo cambio la clave del Wi-Fi?",RAG_FAQ
+"Estimados, ¿Cuáles son los planes de fibrs disponibles?",RAG_FAQ
+"buenas noches, me están mandando a dar vueltas entre departamentos no aguanto más",DERIVACION_HUMANA
+"Estimados, El Wi-Fi no llega al segundo piso",RAG_FAQ
+Una pregunta: Me están acosando con llamadas de cobranza indebida,DERIVACION_HUMANA
+"Oye, Voy a hacer un reclamo en SERNAC si no me solucionan",DERIVACION_HUMANA
+"Mira, Necesito una constancia de pago al día es urgente",CONSULTA_SIEBEL
+"Buenos días, Deseo desuscribirme del servicio de internet hogar ya intenté de todo",BAJA_URGENTE
+"Por favor, ¿Me pueden mandar un técnico a la casa?",RAG_FAQ
+¿Puedo usar eSIM con ustedes?,RAG_FAQ
+"Buenas, La luz roja del módem dice LOS, ¿qué significa?",RAG_FAQ
+"Me urge, Me dijeron que iban a aplicar un descuento, ¿se hizo? no sé qué hacer",CONSULTA_SIEBEL
+Necesito ayuda: Necesito que un ejecutivo me llame de vuelta,DERIVACION_HUMANA
+¿DÓNDE PUEDO PAGAR LA BOLTA DEL TELÉFONO?,RAG_FAQ
+"Hola buenas, El técnico no fue a la cita que pedí estoy chato",RAG_FAQ
+"Estimados, Quiero ver las facturas de los últimos 6 meses no sé qué hacer",CONSULTA_SIEBEL
+"hola, ¿tienen plan con televisión incluida? estoy chato",RAG_FAQ
+Necesito ayuda: ¿Cuándo me instalan el servicio que contraté?,CONSULTA_SIEBEL
+"Mira, ¿Puedo pagar con tarjeta de crédito? por favor",RAG_FAQ
+"Buenas tardes, Me están acosando con llamadas de cobranza indebida",DERIVACION_HUMANA
+"Buenas, ¿Cuál es el procedimiento para dar de baja todo?",BAJA_URGENTE
+"Disculpa, Quiero dar de baja mi servicio de internet",BAJA_URGENTE
+"Me urge, ¿Cuándo vence mi boleta de este mes?",RAG_FAQ
+"Por favor, Me quiero ir de esta compañía, cancelen todo porfa",BAJA_URGENTE
+una consulta: quiero que me indemnicen por los días sin servicio porfa,DERIVACION_HUMANA
+Consulta rápida: Necesito cancelar mi plan ahora mismo porfa,BAJA_URGENTE
+"Perdón, Llevo esperando más de 30 minutos, esto es inaceptable ojalá me ayuden",DERIVACION_HUMANA
+"Hola, ¿Dónde veo el detalle de mi boleta? por favor",RAG_FAQ
+"Buenos días, Necesito cancelar mi plan ahora mismo",BAJA_URGENTE
+"Buenas noches, Quiero anular el contrato porque me voy a otra empresa lo necesito hoy",BAJA_URGENTE
+"Consulta rápida: Necesito hablar con una persona real, no con un bot es urgente",DERIVACION_HUMANA
+"buenas tardes, me cambiaron el plan sin mi consentimiento, esto es fraude estoy chato",DERIVACION_HUMANA
+"Hola buenas, Me dijeron que iban a aplicar un descuento, ¿se hizo?",CONSULTA_SIEBEL
+"Buenas noches, Necesito hablar con el departamento legal",DERIVACION_HUMANA
+Necesito ayuda: Necesito una copia de mi voleta anterior por favor,RAG_FAQ
+"Hola, Quiero poner un reclamo formal y que quede registrado ojalá me ayuden",DERIVACION_HUMANA
+"Urgente: Cancélenme todo, internet, teléfono y tele no aguanto más",BAJA_URGENTE
+"Disculpa, ¿Pueden confirmar mi número de cliente? no aguanto más",CONSULTA_SIEBEL
+"disculpa, me cambiaron de plan sin autorización, revisen por favor lo necesito hoy",CONSULTA_SIEBEL
+"Una consulta: Cancelen todo de inmediato, no quiero más excusas porfa",BAJA_URGENTE
+"Oiga, Necesito baja inmediata, me están cobrando un servision malo no sé qué hacer",BAJA_URGENTE
+"Buenas tardes, Quiero hacer un reclamo formal por mal servicio estoy chato",DERIVACION_HUMANA
+"Hola buenas, ¿Pueden enviarme el contrato por correo? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Mira, Quiero dar de baja la línea de teléfono fijo",BAJA_URGENTE
+"Urgente: Cancelen mi cuenta, no quiero recibir más cobros",BAJA_URGENTE
+"Disculpa, ¿Pueden actualizar mi dirección en el sistema? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"Hola, Llevo 3 meses con el mismo problema y nadie me soluciona",DERIVACION_HUMANA
+"Buenas tardes, Quiero anular el contrato porque me voy a otra empresa por favor",BAJA_URGENTE
+Necesito que me cancelen el servicio de televisión estoy chato,BAJA_URGENTE
+"Urgente: Es la tercera vez que llamo por lo mismo, ya me aburrí ¿pueden ayudarme?",DERIVACION_HUMANA
+"Hola, ¿Puedo mejorar la señal del Wi-Fi?",RAG_FAQ
+"Hola buenas, Necesito un certificado de que estoy al día",CONSULTA_SIEBEL
+"Consulta rápida: Se me pasó la fecha de pago, ¿me van a cortar el servicio? porfa",RAG_FAQ
+"Disculpa, ¿Pueden enviarme el contrato por correo? ojalá me ayuden",CONSULTA_SIEBEL
+"Me urge, ¿Está registrado mi cambio de plan?",CONSULTA_SIEBEL
+Urgente: Necesito confirmar la fecha de instalación estoy chato,CONSULTA_SIEBEL
+"Urgente: Mi interner está lento hace rato, ¿qué hago? me tienen aburrido",RAG_FAQ
+"Perdón, Cancélenme todo, internet, teléfono y tele lo necesito hoy",BAJA_URGENTE
+"Mira, ¿Cuántos meses de permanencia tiene el plan?",RAG_FAQ
+"una consulta: quiero anular todo, estoy harto del servicio",BAJA_URGENTE
+"Buenos días, Necesito actualizar mi RUT en la cuenta no sé qué hacer",CONSULTA_SIEBEL
+Una pregunta: Quiero la baja inmediata del servicio ¿pueden ayudarme?,BAJA_URGENTE
+"Buenas noches, Me dijeron que me devolvían la plata y nunca lo hicieron llevo horas esperando",DERIVACION_HUMANA
+"Buenos días, El técnico no fue a la cita que pedí ya intenté de todo",RAG_FAQ
+"Buenas noches, Me prometieron una bonificación, no la veo reflejada gracias",CONSULTA_SIEBEL
+me están acosando con llamadas de cobranza indebida porfa,DERIVACION_HUMANA
+"perdón, ¿cuántas gigas incluye mi plan de celular?",RAG_FAQ
+"Buenas tardes, ¿Pueden cambiar el correo asociado a mi cuenta? lo necesito hoy",CONSULTA_SIEBEL
+Urgente: Quiero hacer un reclamo formal por mal servicio,DERIVACION_HUMANA
+¿Cuánto me cobran por salirme del plan antes de tiempo? gracias,BAJA_URGENTE
+"Buenos días, ¿Cómo doy de baja si estoy en permanencia?",BAJA_URGENTE
+"BUENAS TARDES, QUIERO LA BAJA INMEDIATA DEL SERVICIO LLEVO HORAS ESPERANDO",BAJA_URGENTE
+"OIGA, QUIERO SABER CUÁNTO DEBO EN MI BOLETA",RAG_FAQ
+Consulta rápida: ¿Cuántos meses de permanencia tiene el plan?,RAG_FAQ
+Una consulta: Me están acosando con llamadas de cobranza indebida estoy chato,DERIVACION_HUMANA
+Necesito que me cancelen el servision de televisión ¿pueden ayudarme?,BAJA_URGENTE
+Necesito ayuda: ¿Está registrado mi cambio de plan? llevo horas esperando,CONSULTA_SIEBEL
+"Buenas, Me quiero ir, ¿tienen multa por baja anticipada?",BAJA_URGENTE
+Urgente: ¿Pueden revisar si tengo deuda pendiente?,CONSULTA_SIEBEL
+necesito ayuda: ¿puedo mejorar la señal del wi-fi?,RAG_FAQ
+"Mira, Necesito el detalle de las llamadas de este mes ojalá me ayuden",CONSULTA_SIEBEL
+una pregunta: ¿dónde puedo pagar la boleta del teléfono? estoy chato,RAG_FAQ
+consulta rápida: doy de baja el plan porque me voy del país,BAJA_URGENTE
+URGENTE: SE ME CAYÓ LA FIBRS ÓPTICA Y NO VUELVE,RAG_FAQ
+Una pregunta: ¿Pueden confirmar mi número de cliente?,CONSULTA_SIEBEL
+"Disculpa, Quiero terminar mi contrato anticipadamente",BAJA_URGENTE
+"Disculpa, Quiero la baja porque el servicio es pésimo no sé qué hacer",BAJA_URGENTE
+"Estimados, ¿Cómo doy de baja si estoy en permanencia? gracias",BAJA_URGENTE
+"BUENAS, NECESITO CONFIRMAR LA FECHA DE INSTALACIÓN LLEVO HORAS ESPERANDO",CONSULTA_SIEBEL
+¿Cuántas gigas incluye mi plan de celular? porfa,RAG_FAQ
+"estimados, ¿dónde puedo pagar la boleta del teléfono?",RAG_FAQ
+"Por favor, Quiero anular todo, estoy harto del servicio",BAJA_URGENTE
+CONSULTA RÁPIDA: ¿ESTÁ ACTIVA MI LÍNEA TELEFÓNICA? NO AGUANTO MÁS,CONSULTA_SIEBEL
+"Mira, ¿Se procesó mi solicitud de mudanza?",CONSULTA_SIEBEL
+"Hola, Quiero saber si mi contrato tiene cláusula de permanencia no sé qué hacer",CONSULTA_SIEBEL
+"Buenas noches, ¿En qué estado está mi solicitud de portabilidad? ¿pueden ayudarme?",CONSULTA_SIEBEL
+"OIGA, NECESITO QUE ME CAMBIEN EL NOMBRE DEL TITULAR",CONSULTA_SIEBEL
+necesito que me cancelen el servicio de televisión no sé qué hacer,BAJA_URGENTE
+"Buenas tardes, Quiero dar de baja la línea +56945503389 ahora es urgente",BAJA_URGENTE
+Una consulta: Llevo 3 meses con el mismo problema y nadie me soluciona llevo horas esperando,DERIVACION_HUMANA
+"Oiga, Quiero poner un reclamo en SUBTEL",DERIVACION_HUMANA
+"perdón, necesito una copia de mi bolta anterior",RAG_FAQ
+Una consulta: Quiero dar de baja la línea +56991030736 ahora,BAJA_URGENTE
+Una consulta: Quiero ver los movimientos de mi cuenta lo necesito hoy,CONSULTA_SIEBEL
+"HOLA BUENAS, QUIERO LA BAJA PORQUE EL SERVICIO ES PÉSIMO ESTOY CHATO",BAJA_URGENTE
+Necesito ayuda: ¿Me pueden mandar un técnico a la casa?,RAG_FAQ
+"Mira, ¿Existen convenios de pago si debo varios meses? me tienen aburrido",RAG_FAQ
+Necesito revisar mis datos de cliente,CONSULTA_SIEBEL
+"hola, necesito actualizar mi rut en la cuenta",CONSULTA_SIEBEL
+"Oye, Necesito revisar mis datos de cliente",CONSULTA_SIEBEL
+"por favor, cancelen todo de inmediato, no quiero más excusas",BAJA_URGENTE
+"Buenas, Quiero que me indemnicen por los días sin servicio ¿pueden ayudarme?",DERIVACION_HUMANA
+"Estimados, Exijo una compensación por la caída del servicio estoy chato",DERIVACION_HUMANA
+"Buenas tardes, Me quiero ir, ¿tienen multa por baja anticipada? ojalá me ayuden",BAJA_URGENTE
+Urgente: Quiero la baja inmediata del servicio es urgente,BAJA_URGENTE
+"Buenos días, Necesito un comprobante para mi reclamo en SUBTEL no aguanto más",DERIVACION_HUMANA
+"Buenas tardes, Me dijeron que me devolvían la plata y nunca lo hicieron",DERIVACION_HUMANA
+"hola buenas, ¿puedo conectar mi propio router?",RAG_FAQ
+Consulta rápida: Doy de baja porque la fibra nunca funcionó bien estoy chato,BAJA_URGENTE
+"Oiga, Voy a hacer un reclamo en SERNAC si no me solucionan es urgente",DERIVACION_HUMANA
+"Hola buenas, Quiero que me indemnicen por los días sin servicio gracias",DERIVACION_HUMANA
+"Buenas, Necesito un comprobante para mi reclamo en SUBTEL",DERIVACION_HUMANA
+"Me urge, Necesito hablar con una persona real, no con un bot no aguanto más",DERIVACION_HUMANA
+¿Está registrado mi cambio de plan? gracias,CONSULTA_SIEBEL
+"Oye, ¿Puedo pagar mi boleta en ServiPag?",RAG_FAQ
+"Buenos días, Doy de baja el plan porque me voy del país lo necesito hoy",BAJA_URGENTE
+"Oiga, El técnico no fue a la cita que pedí ojalá me ayuden",RAG_FAQ
+"estimados, ¿pueden verificar si mi pago ya fue registrado? porfa",CONSULTA_SIEBEL
+"Buenas noches, ¿Cómo cambio la clave del Wi-Fi?",RAG_FAQ
+"Buenas, ¿En qué estado está mi solicitud de portabilidad? ojalá me ayuden",CONSULTA_SIEBEL
+"buenos días, quiero terminar mi contrato anticipadamente lo necesito hoy",BAJA_URGENTE
+"Por favor, ¿Cuáles son los planes de fibra disponibles? no sé qué hacer",RAG_FAQ
+"Por favor, ¿Qué plan me conviene si trabajo desde la casa? estoy chato",RAG_FAQ
+"urgente: me cortaron el servicio sin aviso, es ilegal gracias",DERIVACION_HUMANA
+"perdón, me están vulnerando mis derechos como consumidor me tienen aburrido",DERIVACION_HUMANA
+"Una pregunta: Me cambiaron el plan sin mi consentimiento, esto es fraude",DERIVACION_HUMANA
+urgente: me están mandando a dar vueltas entre departamentos,DERIVACION_HUMANA
+Necesito una copia de mi boleta anterior por favor,RAG_FAQ
+Necesito ayuda: Necesito un comprobante para mi reclamo en SUBTEL,DERIVACION_HUMANA
+Una pregunta: ¿Cuándo vence mi boleta de este mes?,RAG_FAQ
+"Consulta rápida: Cancelen mi cuenta, no quiero recibir más cobros porfa",BAJA_URGENTE
+"me urge, me cambiaron el plan sin mi consentimiento, esto es fraude estoy chato",DERIVACION_HUMANA
+"estimados, ¿está registrado mi cambio de plan? me tienen aburrido",CONSULTA_SIEBEL
+Urgente: ¿En qué estado está mi solicitud de portabilidad?,CONSULTA_SIEBEL
+"Hola, Cancelen mi cuenta, no quiero recibir más cobros porfa",BAJA_URGENTE
+"Buenas tardes, ¿Cuándo me instalan el servicio que contraté?",CONSULTA_SIEBEL
+"Una pregunta: Me quiero ir de esta compañía, cancelen todo ya intenté de todo",BAJA_URGENTE
+"No quiero renovar el plan, quiero que se cancele es urgente",BAJA_URGENTE
+"BUENOS DÍAS, ¿PUEDEN ENVIARME EL CONTRATO POR CORREO? LO NECESITO HOY",CONSULTA_SIEBEL
+"Me urge, Mi internet está lento hace rato, ¿qué hago?",RAG_FAQ
+"Buenas noches, ¿Qué hago si la luz del router está roja? me tienen aburrido",RAG_FAQ
+"estimados, ¿cómo activo el pago automático pac?",RAG_FAQ
+Consulta rápida: El técnico dañó una pared y nadie responde porfa,DERIVACION_HUMANA
+"Buenas noches, ¿Pueden verificar si mi pago ya fue registrado? ojalá me ayuden",CONSULTA_SIEBEL
+"consulta rápida: me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+"Disculpa, ¿Pueden actualizar mi dirección en el sistema? ojalá me ayuden",CONSULTA_SIEBEL
+Necesito ayuda: ¿Se activó correctamente mi plan nuevo? me tienen aburrido,CONSULTA_SIEBEL
+"Buenas, Cancelen mi cuenta, no quiero recibir más cobros por favor",BAJA_URGENTE
+Consulta rápida: Llevo semanas sin internec y nadie se hace cargo ya intenté de todo,DERIVACION_HUMANA
+urgente: el técnico no fue a la cita que pedí llevo horas esperando,RAG_FAQ
+"Consulta rápida: La luz roja del módem dice LOS, ¿qué significa? ¿pueden ayudarme?",RAG_FAQ
+una pregunta: el técnico dañó una pared y nadie responde ojalá me ayuden,DERIVACION_HUMANA
+"Hola buenas, Quiero ver las facturas de los últimos 6 meses no aguanto más",CONSULTA_SIEBEL
+"Mira, Me prometieron una bonificación, no la veo reflejada no aguanto más",CONSULTA_SIEBEL
+"buenas tardes, quiero anular el contrato porque me voy a otra empresa gracias",BAJA_URGENTE
+"buenas, quiero la baja porque el servicio es pésimo ojalá me ayuden",BAJA_URGENTE
+"Buenas tardes, ¿Cómo cambio la clave del Wi-Fi?",RAG_FAQ
+Urgente: ¿Cuánto me cobran por salirme del plan antes de tiempo?,BAJA_URGENTE
+Consulta rápida: Deseo desuscribirme del servicio de internet hogar,BAJA_URGENTE
+Por favor den de baja mi servicio lo antes posible,BAJA_URGENTE
+"Me urge, ¿Me pueden mandar un técnico a la casa?",RAG_FAQ
+Una pregunta: Mi teléfono fijo no tiene tono gracias,RAG_FAQ
+"Hola buenas, ¿Cuánto sale el plan con Netflix incluido?",RAG_FAQ
+"OYE, ME ESTÁN COBRANDO UN SERVICIO QUE NUNCA CONTRATÉ",DERIVACION_HUMANA
+¿Cuál es el procedimiento para dar de baja todo?,BAJA_URGENTE
+"Necesito ayuda: Me cambiaron de plan sin autorización, revisen por favor no sé qué hacer",CONSULTA_SIEBEL
+"Buenos días, ¿Cuánto tiempo lleva mi reclamo sin resolver? lo necesito hoy",CONSULTA_SIEBEL
+"Oye, Me quiero ir, ¿tienen multa por baja anticipada? estoy chato",BAJA_URGENTE
+"Me urge, ¿Cuándo me instalan el servicio que contraté? no sé qué hacer",CONSULTA_SIEBEL
+"Oye, Me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+"Buenos días, Doy de baja porque la fibra nunca funcionó bien llevo horas esperando",BAJA_URGENTE
+"oiga, exijo hablar con un supervisor ahora",DERIVACION_HUMANA
+"Disculpa, Quiero anular todo, estoy harto del servicio estoy chato",BAJA_URGENTE
+"Buenas tardes, Necesito que me cambien el nombre del titular es urgente",CONSULTA_SIEBEL
+"Hola buenas, Quiero ver el historial de mis pagos",CONSULTA_SIEBEL
+Una consulta: Quiero ver el historial de mis pagos no sé qué hacer,CONSULTA_SIEBEL
+Necesito ayuda: No me funciona el decodificador de tele por favor,RAG_FAQ
+NECESITO AYUDA: QUIERO ANULAR EL CONTRATO PORQUE ME VOY A OTRA EMPRESA ME TIENEN ABURRIDO,BAJA_URGENTE
+"Buenas, Quiero dar de baja la línea de teléfono fijo ¿pueden ayudarme?",BAJA_URGENTE
+"Estimados, ¿Me pueden mandar un técnico a la casa? llevo horas esperando",RAG_FAQ
+Urgente: Quiero anular el contrato porque me voy a otra empresa por favor,BAJA_URGENTE
+"buenos días, necesito una copia de mi boleta anterior no aguanto más",RAG_FAQ
+"Buenas tardes, Me quiero cambiar desde otra compañía",RAG_FAQ
+Una pregunta: Necesito dar de baja y que me devuelvan el router,BAJA_URGENTE
+"Consulta rápida: Me dijeron que iban a aplicar un descuento, ¿se hizo? ya intenté de todo",CONSULTA_SIEBEL
+"Oye, Cancelen mi cuenta, no quiero recibir más cobros",BAJA_URGENTE
+"Urgente: Me niego a seguir hablando con un chatbot, páseme a un humano llevo horas esperando",DERIVACION_HUMANA
+Necesito ayuda: ¿Se procesó mi solicitud de mudanza?,CONSULTA_SIEBEL
+"Buenos días, Quiero ver el historial de mis pagos no aguanto más",CONSULTA_SIEBEL
+"ME URGE, EL TÉCNICO DAÑÓ UNA PARED Y NADIE RESPONDE OJALÁ ME AYUDEN",DERIVACION_HUMANA
+Necesito ayuda: No me funciona el decodificador de tele gracias,RAG_FAQ
+"Oiga, Quiero dar de baja la línea +56940587988 ahora por favor",BAJA_URGENTE
+"Mira, Necesito actualizar mi RUT en la cuenta por favor",CONSULTA_SIEBEL
+una pregunta: me están cobrando un servicio que nunca contraté lo necesito hoy,DERIVACION_HUMANA
+"Buenas tardes, Necesito un certificado de que estoy al día",CONSULTA_SIEBEL
+"Estimados, Necesito un certificado de que estoy al día estoy chato",CONSULTA_SIEBEL
+"Me urge, Necesito el detalle de las llamadas de este mes llevo horas esperando",CONSULTA_SIEBEL
+"Oye, Deseo desuscribirme del servicio de internet hogar por favor",BAJA_URGENTE
+Consulta rápida: ¿Cómo funciona la portabilidad numérica? no aguanto más,RAG_FAQ
+"Buenas, Se me pasó la fecha de pago, ¿me van a cortar el servicio?",RAG_FAQ
+¿Cómo reinicio el router?,RAG_FAQ
+"Hola, ¿Cuánto cuesta la cuota mensual de mi plan? es urgente",RAG_FAQ
+"Me urge, Mi teléfono fijo no tiene tono ojalá me ayuden",RAG_FAQ
+"buenos días, ¿cuánto tiempo lleva mi reclam sin resolver? porfa",CONSULTA_SIEBEL
+"hola, ¿cuánto tiempo lleva mi reclsmo sin resolver? no sé qué hacer",CONSULTA_SIEBEL
+"Disculpa, Me niego a seguir hablando con un chatbot, páseme a un humano",DERIVACION_HUMANA
+Necesito ayuda: Necesito el detalle de las llamadas de este mes ¿pueden ayudarme?,CONSULTA_SIEBEL
+"Oye, ¿Pueden cambiar el correo asociado a mi cuenta?",CONSULTA_SIEBEL
+"Necesito ayuda: Me dijeron que iban a aplicar un descuento, ¿se hizo?",CONSULTA_SIEBEL
+Una consulta: Quiero saber cuántos gigas he consumido este mes lo necesito hoy,CONSULTA_SIEBEL
+"Por favor, ¿Puedo subir la velocidad de mi plan?",RAG_FAQ
+Necesito ayuda: ¿Pueden verificar si mi pago ya fue registrado? llevo horas esperando,CONSULTA_SIEBEL
+"Buenas tardes, ¿Puedo subir la velocidad de mi plan?",RAG_FAQ
+"Por favor, Necesito cancelar antes de que me cobren otro mes me tienen aburrido",BAJA_URGENTE
+"Necesito hablar con una persona real, no con un bot estoy chato",DERIVACION_HUMANA
+"me urge, quiero el número de mi reclamo para seguimiento legal",DERIVACION_HUMANA
+"Buenas, Me llegó un cobro que no corresponde en la boleta no sé qué hacer",RAG_FAQ
+"Oye, Voy a publicar esto en redes sociales si no lo resuelven",DERIVACION_HUMANA
+"buenas tardes, llevo 3 meses con el mismo problema y nadie me soluciona",DERIVACION_HUMANA
+"Buenos días, Necesito el detalle de las llamadas de este mes gracias",CONSULTA_SIEBEL
+"Buenas, ¿Pueden cambiar el correo asociado a mi cuenta?",CONSULTA_SIEBEL
+"disculpa, ¿pueden verificar si mi pago ya fue registrado?",CONSULTA_SIEBEL
+"Perdón, Cancelen mi cuenta, no quiero recibir más cobros",BAJA_URGENTE
+"Hola, Ya no quiero el plan, me quiero salir ojalá me ayuden",BAJA_URGENTE
+Una consulta: ¿Pueden confirmar mi número de cliente?,CONSULTA_SIEBEL
+"Por favor, Llevo esperando más de 30 minutos, esto es inaceptable",DERIVACION_HUMANA
+"Perdón, Quiero el número de mi reclamo para seguimiento legal",DERIVACION_HUMANA
+"Perdón, Me están mandando a dar vueltas entre departamentos es urgente",DERIVACION_HUMANA
+"Hola, ¿Qué plan me conviene si trabajo desde la casa? gracias",RAG_FAQ
+"ME URGE, ¿CÓMO HAGO UN RECLAMO POR COBRO INDEBIDO?",RAG_FAQ
+"Disculpa, Quiero ver el historial de mis pagos",CONSULTA_SIEBEL
+"Buenas noches, Deseo desuscribirme del servicio de internet hogar",BAJA_URGENTE
+Una consulta: ¿Cuánto se demora en llegar el técnico? por favor,RAG_FAQ
+Exijo hablar con un supervisor ahora llevo horas esperando,DERIVACION_HUMANA
+"Estimados, ¿Puedo agregar una línea adicional a mi plan?",RAG_FAQ
+"Estimados, Necesito actualizar mi RUT en la cuenta lo necesito hoy",CONSULTA_SIEBEL
+Una consulta: Necesito que me cambien el nombre del titular,CONSULTA_SIEBEL
+"Hola buenas, Necesito una copia de mi boleta anterior gracias",RAG_FAQ
+"Por favor, Me cortaron el servicio sin aviso, es ilegal",DERIVACION_HUMANA
+"Disculpa, Mi internet se pone muy lento en la noche",RAG_FAQ
+"Disculpa, ¿Cómo hago un reclamo por cobro indebido? llevo horas esperando",RAG_FAQ
+"Buenas, ¿Cuántas boletas debo?",CONSULTA_SIEBEL
+"Buenas, ¿Puedo pagar mi boleta en ServiPag? estoy chato",RAG_FAQ
+¿Cuánto me cobran por salirme del plan antes de tiempo? ojalá me ayuden,BAJA_URGENTE
+Una pregunta: Necesito cancelar antes de que me cobren otro mes no aguanto más,BAJA_URGENTE
+Una consulta: Necesito dar de baja y que me devuelvan el router no sé qué hacer,BAJA_URGENTE
+"Buenas, Quiero ver los movimientos de mi cuenta estoy chato",CONSULTA_SIEBEL
+Urgente: ¿Dónde veo el detalle de mi boleta? ya intenté de todo,RAG_FAQ
+"Oye, Cancélenme todo, intenet, teléfono y tele porfa",BAJA_URGENTE
+"Buenas tardes, Ya puse un reclamo en SERNAC y necesito seguimiento porfa",DERIVACION_HUMANA
+una consulta: quiero terminar mi contrato anticipadamente,BAJA_URGENTE
+"Hola, No me carga ninguna página web",RAG_FAQ
+"Buenas tardes, Quiero anular todo, estoy harto del servicio ¿pueden ayudarme?",BAJA_URGENTE
+Necesito ayuda: Quiero que me indemnicen por los días sin servicio porfa,DERIVACION_HUMANA
+"Mira, Necesito revisar mis datos de cliente",CONSULTA_SIEBEL
+"Disculpa, Ya puse un reclsmo en SERNAC y necesito seguimiento llevo horas esperando",DERIVACION_HUMANA
+"HOLA BUENAS, DESEO TERMINAR LA RELACIÓN CONTRACTUAL CON USTEDES ¿PUEDEN AYUDARME?",BAJA_URGENTE
+Quiero ver los movimientos de mi cuenta lo necesito hoy,CONSULTA_SIEBEL
+"Mira, Me quiero dar de baja pero quiero conservar el número",BAJA_URGENTE
+"oye, ¿está registrado mi cambio de plan?",CONSULTA_SIEBEL
+"Por favor, ¿Puedo mantener mi número si me cambio de plan? no sé qué hacer",RAG_FAQ

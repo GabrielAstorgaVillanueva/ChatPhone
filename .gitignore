@@ -1,0 +1,34 @@
+# Entorno y secretos
+.env
+.env.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing y cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bases vectoriales locales y temporales
+chroma_data/
+chroma_data_*/
+*.sqlite3
+
+# Docker / Logs
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+especificaci_n_ep3_antigravity.md

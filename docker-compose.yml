@@ -1,0 +1,125 @@
+services:
+  # ── PostgreSQL 16 ──────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: chatphone-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-chatphone}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-chatphone_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-chatphone_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init_db.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-chatphone} -d ${POSTGRES_DB:-chatphone_db}"]
+      interval: 5s
+      retries: 5
+
+  # ── RabbitMQ (cola de mensajería) ──────────────────────────
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: chatphone-rabbitmq
+    restart: unless-stopped
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-guest}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-guest}
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      retries: 5
+
+  # ── Siebel Mock CRM ───────────────────────────────────────
+  siebel-mock:
+    build:
+      context: ./siebel_mock
+      dockerfile: Dockerfile
+    container_name: chatphone-siebel-mock
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    environment:
+      - PORT=8001
+
+  # ── API Principal (FastAPI) ────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chatphone-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - chroma_data:/app/chroma_data
+      - ./knowledge_base:/app/knowledge_base:ro
+      - ./demo_docs:/app/demo_docs:ro
+      - ./ml:/app/ml:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      siebel-mock:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 10s
+      retries: 5
+
+  # ── Workers asíncronos ─────────────────────────────────────
+  workers:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    container_name: chatphone-workers
+    restart: unless-stopped
+    env_file:
+      - .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  # ── Dashboard Streamlit ────────────────────────────────────
+  dashboard:
+    build:
+      context: ./dashboard
+      dockerfile: Dockerfile
+    container_name: chatphone-dashboard
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # ── Nginx Reverse Proxy + Rate Limiter ─────────────────────
+  nginx:
+    image: nginx:alpine
+    container_name: chatphone-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      api:
+        condition: service_healthy
+      dashboard:
+        condition: service_started
+
+volumes:
+  pgdata:
+  chroma_data:
